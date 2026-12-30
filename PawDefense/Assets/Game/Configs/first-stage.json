@@ -1,0 +1,51 @@
+{
+  "contentVersion": "0.4.0",
+  "rules": {
+    "slotCount": 7, "maxStar": 3, "startGold": 300, "summonCost": 100,
+    "firstPetId": "cat", "starDamagePermille": [1000, 2200, 4900],
+    "sellGold": [40, 80, 160], "upgradeCosts": [200, 300, 400], "upgradeDamagePermille": 150
+  },
+  "pets": [
+    {"id":"cat", "name":"猎猫", "assetKey":"pets/cat", "attack":"arrow", "damage":20, "intervalMs":600, "rangeCm":1100, "radiusCm":0, "slowPermille":0, "slowMs":0},
+    {"id":"fox", "name":"赤狐", "assetKey":"pets/fox", "attack":"splash", "damage":24, "intervalMs":1300, "rangeCm":1000, "radiusCm":180, "slowPermille":0, "slowMs":0},
+    {"id":"dog", "name":"哨子", "assetKey":"pets/dog", "attack":"frost", "damage":12, "intervalMs":900, "rangeCm":1000, "radiusCm":0, "slowPermille":300, "slowMs":1500}
+  ],
+  "enemies": [
+    {"id":"raiderFox", "name":"饥饿的小狐狸", "hp":84, "speedCmSec":90, "wallDamage":10, "intervalMs":1200, "gold":0},
+    {"id":"raiderDog", "name":"饥饿的小狗", "hp":120, "speedCmSec":105, "wallDamage":12, "intervalMs":1200, "gold":0},
+    {"id":"bean", "name":"吞麦豆", "hp":24, "speedCmSec":85, "wallDamage":8, "intervalMs":1100, "gold":0},
+    {"id":"dart", "name":"闪尾梭", "hp":158, "speedCmSec":100, "wallDamage":15, "intervalMs":900, "gold":0,
+      "abilityAtCm":920, "chargeMs":900, "dashMs":700, "dashSpeedCmSec":400},
+    {"id":"lid", "name":"扣盖虫", "hp":188, "speedCmSec":75, "wallDamage":20, "intervalMs":1500, "gold":0,
+      "abilityAtCm":955, "shellMs":1900, "shellDamagePermille":250}
+  ],
+  "skills": [
+    {"id":"cat_volley", "name":"猫爪连射", "requiresPet":"cat", "effect":"extraShotEveryN", "value":3, "maxStacks":1},
+    {"id":"fox_blast", "name":"火球扩散", "requiresPet":"fox", "effect":"radiusAddCm", "value":60, "maxStacks":1},
+    {"id":"long_frost", "name":"寒气延长", "requiresPet":"dog", "effect":"slowAddMs", "value":500, "maxStacks":1},
+    {"id":"ice_mark", "name":"冰霜印记", "requiresPet":"dog", "effect":"damageVsSlowPermille", "value":250, "maxStacks":1},
+    {"id":"merge_bonus", "name":"合成红包", "requiresPet":"", "effect":"goldPerMerge", "value":30, "maxStacks":1},
+    {"id":"team_power", "name":"全队增伤", "requiresPet":"", "effect":"damageAddPermille", "value":100, "maxStacks":3},
+    {"id":"haste", "name":"加速", "requiresPet":"", "effect":"attackSpeedAddPermille", "value":100, "maxStacks":3},
+    {"id":"repair", "name":"修墙", "requiresPet":"", "effect":"healWall", "value":250, "maxStacks":4},
+    {"id":"cash", "name":"金币补给", "requiresPet":"", "effect":"grantGold", "value":120, "maxStacks":4}
+  ],
+  "prologue": [{
+    "id":"granary", "mode":1, "name":"守住粮仓", "prerequisiteId":"", "mapKey":"maps/village",
+    "wallMaxHp":1000, "widthCm":840, "lengthCm":1300, "petPool":["cat"],
+    "choiceAfter":[], "waveGold":0,
+    "waves":[
+      {"number":1, "groups":[{"enemyId":"raiderFox","count":14,"startMs":0,"intervalMs":1850}]},
+      {"number":2, "groups":[{"enemyId":"raiderDog","count":15,"startMs":0,"intervalMs":1750}]}
+    ]
+  }, {
+    "id":"gate", "mode":1, "name":"守住同一扇门", "prerequisiteId":"", "mapKey":"maps/village",
+    "wallMaxHp":1000, "widthCm":840, "lengthCm":1300, "petPool":["cat","dog","fox"],
+    "choiceAfter":[], "waveGold":0,
+    "waves":[
+      {"number":1, "groups":[{"enemyId":"bean","count":17,"startMs":0,"intervalMs":1500},{"enemyId":"bean","count":17,"startMs":400,"intervalMs":1500}]},
+      {"number":2, "groups":[{"enemyId":"dart","count":7,"startMs":0,"intervalMs":3850},{"enemyId":"bean","count":6,"startMs":2300,"intervalMs":3850}]},
+      {"number":3, "groups":[{"enemyId":"lid","count":7,"startMs":0,"intervalMs":4000},{"enemyId":"bean","count":6,"startMs":2500,"intervalMs":4000}]}
+    ]
+  }]
+}

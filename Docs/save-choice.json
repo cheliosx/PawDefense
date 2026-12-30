@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.1.0",
+  "revision": 6,
+  "savedAtUtc": "2026-12-25T06:00:00Z",
+  "profile": {
+    "stageRecords": [{"stageId":"meadow", "cleared":false, "bestClearedWave":4}],
+    "seenPetIds": ["cat", "fox", "rabbit"],
+    "settings": {"soundEnabled":true, "quality":"low"}
+  },
+  "hasRun": true,
+  "run": {
+    "runId": "example-001", "stageId": "meadow", "phase": "AwaitChoice", "nextWave": 5,
+    "wallHp": 830, "gold": 148, "upgradeLevel": 0, "speed": 2,
+    "summonCount": 6, "mergeCount": 1,
+    "slots": [
+      {"petId":"cat", "star":1},
+      {"petId":"rabbit", "star":1},
+      {"petId":"fox", "star":2},
+      {"petId":"cat", "star":1},
+      {"petId":"rabbit", "star":1},
+      {"petId":"", "star":0},
+      {"petId":"", "star":0}
+    ],
+    "pickedSkillIds": ["team_power"],
+    "pendingSkillIds": ["cat_volley", "ice_mark", "merge_bonus"],
+    "random": {"algorithm":"PM16807-v1", "summonState":31720, "choiceState":70481, "spawnState":43217}
+  }
+}

@@ -1,0 +1,3025 @@
+fileFormatVersion: 2
+guid: 2d6710ba35724cab9dfe45472a6d8a90
+ModelImporter:
+  serializedVersion: 22361
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: group1
+  - first:
+      1: 100002
+    second: head1_AttributesConnectToUpperBody
+  - first:
+      1: 100004
+    second: head1_Buffer
+  - first:
+      1: 100006
+    second: head1_cluster1Handle
+  - first:
+      1: 100008
+    second: head1_Control
+  - first:
+      1: 100010
+    second: head1_head
+  - first:
+      1: 100012
+    second: head1_neck
+  - first:
+      1: 100014
+    second: head1_neckAWUPAimer
+  - first:
+      1: 100016
+    second: head1_neckAWUPLean
+  - first:
+      1: 100018
+    second: head1_neckAWUPTwist
+  - first:
+      1: 100020
+    second: head1_neckAWUPUnTwist
+  - first:
+      1: 100022
+    second: head1_neckBuffer
+  - first:
+      1: 100024
+    second: head1_neckControl
+  - first:
+      1: 100026
+    second: head1_neckSpace
+  - first:
+      1: 100028
+    second: head1_ParentConstrain
+  - first:
+      1: 100030
+    second: head1_ParentToUpperBody
+  - first:
+      1: 100032
+    second: head1_ParentToWorld
+  - first:
+      1: 100034
+    second: head1_RotateToIsolate
+  - first:
+      1: 100036
+    second: head1_rotIsolate
+  - first:
+      1: 100038
+    second: joint1
+  - first:
+      1: 100040
+    second: joint2
+  - first:
+      1: 100042
+    second: joint3
+  - first:
+      1: 100044
+    second: joint4
+  - first:
+      1: 100046
+    second: joint5
+  - first:
+      1: 100048
+    second: joint6
+  - first:
+      1: 100050
+    second: joint7
+  - first:
+      1: 100052
+    second: joint8
+  - first:
+      1: 100054
+    second: joint9
+  - first:
+      1: 100056
+    second: leftArm1_aim22
+  - first:
+      1: 100058
+    second: leftArm1_aimtargetReName
+  - first:
+      1: 100060
+    second: leftArm1_aimWithoutUpVector2_aim
+  - first:
+      1: 100062
+    second: leftArm1_aimWithoutUpVector2_aim1
+  - first:
+      1: 100064
+    second: leftArm1_aimWithoutUpVector2_lean
+  - first:
+      1: 100066
+    second: leftArm1_aimWithoutUpVector2_twist
+  - first:
+      1: 100068
+    second: leftArm1_aimWithoutUpVector_2untwist
+  - first:
+      1: 100070
+    second: leftArm1_aimWithoutUpVector_lean
+  - first:
+      1: 100072
+    second: leftArm1_aimWithoutUpVector_twist
+  - first:
+      1: 100074
+    second: leftArm1_aimWithoutUpVector_untwist
+  - first:
+      1: 100076
+    second: leftArm1_ArmIKBuffer
+  - first:
+      1: 100078
+    second: leftArm1_ArmIKControl
+  - first:
+      1: 100080
+    second: leftArm1_ArmIKHandle
+  - first:
+      1: 100082
+    second: leftArm1_AttributesConnectToUpperBody
+  - first:
+      1: 100084
+    second: leftArm1_ClavicalBuffer
+  - first:
+      1: 100086
+    second: leftArm1_ClavicalControl
+  - first:
+      1: 100088
+    second: leftArm1_distanceDimension5
+  - first:
+      1: 100090
+    second: leftArm1_HandBuffer
+  - first:
+      1: 100092
+    second: leftArm1_HandControl
+  - first:
+      1: 100094
+    second: leftArm1_HiResClavical
+  - first:
+      1: 100096
+    second: leftArm1_HiResHand
+  - first:
+      1: 100098
+    second: leftArm1_HiResLowerArm
+  - first:
+      1: 100100
+    second: leftArm1_HiResLowerArmTwist
+  - first:
+      1: 100102
+    second: leftArm1_HiResUpperArm
+  - first:
+      1: 100104
+    second: leftArm1_HiResUpperArmTwist
+  - first:
+      1: 100106
+    second: leftArm1_locator1
+  - first:
+      1: 100108
+    second: leftArm1_locator2
+  - first:
+      1: 100110
+    second: leftArm1_LowerArmBuffer
+  - first:
+      1: 100112
+    second: leftArm1_LowerArmControl
+  - first:
+      1: 100114
+    second: leftArm1_ParentConstrain
+  - first:
+      1: 100116
+    second: leftArm1_ParentToWorldNull
+  - first:
+      1: 100118
+    second: leftArm1_Rig_Clavical
+  - first:
+      1: 100120
+    second: leftArm1_Rig_Hand
+  - first:
+      1: 100122
+    second: leftArm1_Rig_LowerArm
+  - first:
+      1: 100124
+    second: leftArm1_Rig_UpperArm
+  - first:
+      1: 100126
+    second: leftArm1_Rigging
+  - first:
+      1: 100128
+    second: leftArm1_RigJoints
+  - first:
+      1: 100130
+    second: leftArm1_UpperArmBuffer
+  - first:
+      1: 100132
+    second: leftArm1_UpperArmControl
+  - first:
+      1: 100134
+    second: leftFinger1_Control
+  - first:
+      1: 100136
+    second: leftFinger1_ControlBuffer
+  - first:
+      1: 100138
+    second: leftFinger1_Joint1
+  - first:
+      1: 100140
+    second: leftFinger1_Joint2
+  - first:
+      1: 100142
+    second: leftFinger1_Joint3
+  - first:
+      1: 100144
+    second: leftFinger1_MetaCarpel
+  - first:
+      1: 100146
+    second: leftFinger1_ParentConstrain
+  - first:
+      1: 100148
+    second: leftFinger1_rig
+  - first:
+      1: 100150
+    second: leftFinger1_upVector
+  - first:
+      1: 100152
+    second: leftLeg1_arrowClusters
+  - first:
+      1: 100154
+    second: leftLeg1_AttributesConnectToUpperBody
+  - first:
+      1: 100156
+    second: leftLeg1_distanceDimension1
+  - first:
+      1: 100158
+    second: leftLeg1_DistanceMeasure1
+  - first:
+      1: 100160
+    second: leftLeg1_DistanceMeasure2
+  - first:
+      1: 100162
+    second: leftLeg1_FootArrowPoleVector
+  - first:
+      1: 100164
+    second: leftLeg1_FootBuffer
+  - first:
+      1: 100166
+    second: leftLeg1_FootControl
+  - first:
+      1: 100168
+    second: leftLeg1_footControlSizer
+  - first:
+      1: 100170
+    second: leftLeg1_FootIK
+  - first:
+      1: 100172
+    second: leftLeg1_FootIKPoleVector
+  - first:
+      1: 100174
+    second: leftLeg1_HeelRaiser
+  - first:
+      1: 100176
+    second: leftLeg1_highResJointAimer
+  - first:
+      1: 100178
+    second: leftLeg1_hipTwistAimer
+  - first:
+      1: 100180
+    second: leftLeg1_hipUpVect1
+  - first:
+      1: 100182
+    second: leftLeg1_hipUpVect2
+  - first:
+      1: 100184
+    second: leftLeg1_HiResFoot
+  - first:
+      1: 100186
+    second: leftLeg1_HiResLowerLeg
+  - first:
+      1: 100188
+    second: leftLeg1_HiResLowerLegTwist
+  - first:
+      1: 100190
+    second: leftLeg1_HiResToe
+  - first:
+      1: 100192
+    second: leftLeg1_HiResUpperLeg
+  - first:
+      1: 100194
+    second: leftLeg1_HiResUpperLegTwist
+  - first:
+      1: 100196
+    second: leftLeg1_IKHeelControl
+  - first:
+      1: 100198
+    second: leftLeg1_IKSwitchToePlacer
+  - first:
+      1: 100200
+    second: leftLeg1_LegIKAimed
+  - first:
+      1: 100202
+    second: leftLeg1_LegIKBuffer
+  - first:
+      1: 100204
+    second: leftLeg1_LegIKControl
+  - first:
+      1: 100206
+    second: leftLeg1_LowerLegBuffer
+  - first:
+      1: 100208
+    second: leftLeg1_LowerLegControl
+  - first:
+      1: 100210
+    second: leftLeg1_ParentConstrain
+  - first:
+      1: 100212
+    second: leftLeg1_ParentToWorldNull
+  - first:
+      1: 100214
+    second: leftLeg1_poleVectCounterAim
+  - first:
+      1: 100216
+    second: leftLeg1_RigAim
+  - first:
+      1: 100218
+    second: leftLeg1_RigFoot
+  - first:
+      1: 100220
+    second: leftLeg1_Rigging
+  - first:
+      1: 100222
+    second: leftLeg1_RigJoints
+  - first:
+      1: 100224
+    second: leftLeg1_RigLowerLeg
+  - first:
+      1: 100226
+    second: leftLeg1_RigToe
+  - first:
+      1: 100228
+    second: leftLeg1_RigToe_end
+  - first:
+      1: 100230
+    second: leftLeg1_RigToeAim
+  - first:
+      1: 100232
+    second: leftLeg1_RigUpperLeg
+  - first:
+      1: 100234
+    second: leftLeg1_switchIKOut
+  - first:
+      1: 100236
+    second: leftLeg1_ToeBuffer
+  - first:
+      1: 100238
+    second: leftLeg1_ToeControl
+  - first:
+      1: 100240
+    second: leftLeg1_ToeIK
+  - first:
+      1: 100242
+    second: leftLeg1_ToeIKPoleVector
+  - first:
+      1: 100244
+    second: leftLeg1_ToeRaiser
+  - first:
+      1: 100246
+    second: leftLeg1_UpperLegBuffer
+  - first:
+      1: 100248
+    second: leftLeg1_UpperLegControl
+  - first:
+      1: 100250
+    second: leftLeg2_arrowClusters
+  - first:
+      1: 100252
+    second: leftLeg2_AttributesConnectToUpperBody
+  - first:
+      1: 100254
+    second: leftLeg2_distanceDimension1
+  - first:
+      1: 100256
+    second: leftLeg2_DistanceMeasure1
+  - first:
+      1: 100258
+    second: leftLeg2_DistanceMeasure2
+  - first:
+      1: 100260
+    second: leftLeg2_FootArrowPoleVector
+  - first:
+      1: 100262
+    second: leftLeg2_FootBuffer
+  - first:
+      1: 100264
+    second: leftLeg2_FootControl
+  - first:
+      1: 100266
+    second: leftLeg2_footControlSizer
+  - first:
+      1: 100268
+    second: leftLeg2_FootIK
+  - first:
+      1: 100270
+    second: leftLeg2_FootIKPoleVector
+  - first:
+      1: 100272
+    second: leftLeg2_HeelRaiser
+  - first:
+      1: 100274
+    second: leftLeg2_highResJointAimer
+  - first:
+      1: 100276
+    second: leftLeg2_hipTwistAimer
+  - first:
+      1: 100278
+    second: leftLeg2_hipUpVect1
+  - first:
+      1: 100280
+    second: leftLeg2_hipUpVect2
+  - first:
+      1: 100282
+    second: leftLeg2_HiResFoot
+  - first:
+      1: 100284
+    second: leftLeg2_HiResLowerLeg
+  - first:
+      1: 100286
+    second: leftLeg2_HiResLowerLegTwist
+  - first:
+      1: 100288
+    second: leftLeg2_HiResToe
+  - first:
+      1: 100290
+    second: leftLeg2_HiResUpperLeg
+  - first:
+      1: 100292
+    second: leftLeg2_HiResUpperLegTwist
+  - first:
+      1: 100294
+    second: leftLeg2_IKHeelControl
+  - first:
+      1: 100296
+    second: leftLeg2_IKSwitchToePlacer
+  - first:
+      1: 100298
+    second: leftLeg2_LegIKAimed
+  - first:
+      1: 100300
+    second: leftLeg2_LegIKBuffer
+  - first:
+      1: 100302
+    second: leftLeg2_LegIKControl
+  - first:
+      1: 100304
+    second: leftLeg2_LowerLegBuffer
+  - first:
+      1: 100306
+    second: leftLeg2_LowerLegControl
+  - first:
+      1: 100308
+    second: leftLeg2_ParentConstrain
+  - first:
+      1: 100310
+    second: leftLeg2_ParentToWorldNull
+  - first:
+      1: 100312
+    second: leftLeg2_poleVectCounterAim
+  - first:
+      1: 100314
+    second: leftLeg2_RigAim
+  - first:
+      1: 100316
+    second: leftLeg2_RigFoot
+  - first:
+      1: 100318
+    second: leftLeg2_Rigging
+  - first:
+      1: 100320
+    second: leftLeg2_RigJoints
+  - first:
+      1: 100322
+    second: leftLeg2_RigLowerLeg
+  - first:
+      1: 100324
+    second: leftLeg2_RigToe
+  - first:
+      1: 100326
+    second: leftLeg2_RigToe_end
+  - first:
+      1: 100328
+    second: leftLeg2_RigToeAim
+  - first:
+      1: 100330
+    second: leftLeg2_RigUpperLeg
+  - first:
+      1: 100332
+    second: leftLeg2_switchIKOut
+  - first:
+      1: 100334
+    second: leftLeg2_ToeBuffer
+  - first:
+      1: 100336
+    second: leftLeg2_ToeControl
+  - first:
+      1: 100338
+    second: leftLeg2_ToeIK
+  - first:
+      1: 100340
+    second: leftLeg2_ToeIKPoleVector
+  - first:
+      1: 100342
+    second: leftLeg2_ToeRaiser
+  - first:
+      1: 100344
+    second: leftLeg2_UpperLegBuffer
+  - first:
+      1: 100346
+    second: leftLeg2_UpperLegControl
+  - first:
+      1: 100348
+    second: leftThumb1_Control
+  - first:
+      1: 100350
+    second: leftThumb1_ControlBuffer
+  - first:
+      1: 100352
+    second: leftThumb1_Joint1
+  - first:
+      1: 100354
+    second: leftThumb1_Joint2
+  - first:
+      1: 100356
+    second: leftThumb1_Joint3
+  - first:
+      1: 100358
+    second: leftThumb1_ParentConstrain
+  - first:
+      1: 100360
+    second: leftThumb1_rig
+  - first:
+      1: 100362
+    second: //RootNode
+  - first:
+      1: 100364
+    second: nurbsCircle1
+  - first:
+      1: 100366
+    second: nurbsCircle2
+  - first:
+      1: 100368
+    second: nurbsCircle3
+  - first:
+      1: 100370
+    second: nurbsCircle4
+  - first:
+      1: 100372
+    second: polySurface24
+  - first:
+      1: 100374
+    second: rightArm1_aim22
+  - first:
+      1: 100376
+    second: rightArm1_aimtargetReName
+  - first:
+      1: 100378
+    second: rightArm1_aimWithoutUpVector2_aim
+  - first:
+      1: 100380
+    second: rightArm1_aimWithoutUpVector2_aim1
+  - first:
+      1: 100382
+    second: rightArm1_aimWithoutUpVector2_lean
+  - first:
+      1: 100384
+    second: rightArm1_aimWithoutUpVector2_twist
+  - first:
+      1: 100386
+    second: rightArm1_aimWithoutUpVector_2untwist
+  - first:
+      1: 100388
+    second: rightArm1_aimWithoutUpVector_lean
+  - first:
+      1: 100390
+    second: rightArm1_aimWithoutUpVector_twist
+  - first:
+      1: 100392
+    second: rightArm1_aimWithoutUpVector_untwist
+  - first:
+      1: 100394
+    second: rightArm1_ArmIKBuffer
+  - first:
+      1: 100396
+    second: rightArm1_ArmIKControl
+  - first:
+      1: 100398
+    second: rightArm1_ArmIKHandle
+  - first:
+      1: 100400
+    second: rightArm1_AttributesConnectToUpperBody
+  - first:
+      1: 100402
+    second: rightArm1_ClavicalBuffer
+  - first:
+      1: 100404
+    second: rightArm1_ClavicalControl
+  - first:
+      1: 100406
+    second: rightArm1_distanceDimension5
+  - first:
+      1: 100408
+    second: rightArm1_HandBuffer
+  - first:
+      1: 100410
+    second: rightArm1_HandControl
+  - first:
+      1: 100412
+    second: rightArm1_HiResClavical
+  - first:
+      1: 100414
+    second: rightArm1_HiResHand
+  - first:
+      1: 100416
+    second: rightArm1_HiResLowerArm
+  - first:
+      1: 100418
+    second: rightArm1_HiResLowerArmTwist
+  - first:
+      1: 100420
+    second: rightArm1_HiResUpperArm
+  - first:
+      1: 100422
+    second: rightArm1_HiResUpperArmTwist
+  - first:
+      1: 100424
+    second: rightArm1_locator1
+  - first:
+      1: 100426
+    second: rightArm1_locator2
+  - first:
+      1: 100428
+    second: rightArm1_LowerArmBuffer
+  - first:
+      1: 100430
+    second: rightArm1_LowerArmControl
+  - first:
+      1: 100432
+    second: rightArm1_ParentConstrain
+  - first:
+      1: 100434
+    second: rightArm1_ParentToWorldNull
+  - first:
+      1: 100436
+    second: rightArm1_Rig_Clavical
+  - first:
+      1: 100438
+    second: rightArm1_Rig_Hand
+  - first:
+      1: 100440
+    second: rightArm1_Rig_LowerArm
+  - first:
+      1: 100442
+    second: rightArm1_Rig_UpperArm
+  - first:
+      1: 100444
+    second: rightArm1_Rigging
+  - first:
+      1: 100446
+    second: rightArm1_RigJoints
+  - first:
+      1: 100448
+    second: rightArm1_UpperArmBuffer
+  - first:
+      1: 100450
+    second: rightArm1_UpperArmControl
+  - first:
+      1: 100452
+    second: rightFinger1_Control
+  - first:
+      1: 100454
+    second: rightFinger1_ControlBuffer
+  - first:
+      1: 100456
+    second: rightFinger1_Joint1
+  - first:
+      1: 100458
+    second: rightFinger1_Joint2
+  - first:
+      1: 100460
+    second: rightFinger1_Joint3
+  - first:
+      1: 100462
+    second: rightFinger1_MetaCarpel
+  - first:
+      1: 100464
+    second: rightFinger1_ParentConstrain
+  - first:
+      1: 100466
+    second: rightFinger1_rig
+  - first:
+      1: 100468
+    second: rightFinger1_upVector
+  - first:
+      1: 100470
+    second: rightLeg1_arrowClusters
+  - first:
+      1: 100472
+    second: rightLeg1_AttributesConnectToUpperBody
+  - first:
+      1: 100474
+    second: rightLeg1_distanceDimension1
+  - first:
+      1: 100476
+    second: rightLeg1_DistanceMeasure1
+  - first:
+      1: 100478
+    second: rightLeg1_DistanceMeasure2
+  - first:
+      1: 100480
+    second: rightLeg1_FootArrowPoleVector
+  - first:
+      1: 100482
+    second: rightLeg1_FootBuffer
+  - first:
+      1: 100484
+    second: rightLeg1_FootControl
+  - first:
+      1: 100486
+    second: rightLeg1_footControlSizer
+  - first:
+      1: 100488
+    second: rightLeg1_FootIK
+  - first:
+      1: 100490
+    second: rightLeg1_FootIKPoleVector
+  - first:
+      1: 100492
+    second: rightLeg1_HeelRaiser
+  - first:
+      1: 100494
+    second: rightLeg1_highResJointAimer
+  - first:
+      1: 100496
+    second: rightLeg1_hipTwistAimer
+  - first:
+      1: 100498
+    second: rightLeg1_hipUpVect1
+  - first:
+      1: 100500
+    second: rightLeg1_hipUpVect2
+  - first:
+      1: 100502
+    second: rightLeg1_HiResFoot
+  - first:
+      1: 100504
+    second: rightLeg1_HiResLowerLeg
+  - first:
+      1: 100506
+    second: rightLeg1_HiResLowerLegTwist
+  - first:
+      1: 100508
+    second: rightLeg1_HiResToe
+  - first:
+      1: 100510
+    second: rightLeg1_HiResUpperLeg
+  - first:
+      1: 100512
+    second: rightLeg1_HiResUpperLegTwist
+  - first:
+      1: 100514
+    second: rightLeg1_IKHeelControl
+  - first:
+      1: 100516
+    second: rightLeg1_IKSwitchToePlacer
+  - first:
+      1: 100518
+    second: rightLeg1_LegIKAimed
+  - first:
+      1: 100520
+    second: rightLeg1_LegIKBuffer
+  - first:
+      1: 100522
+    second: rightLeg1_LegIKControl
+  - first:
+      1: 100524
+    second: rightLeg1_LowerLegBuffer
+  - first:
+      1: 100526
+    second: rightLeg1_LowerLegControl
+  - first:
+      1: 100528
+    second: rightLeg1_ParentConstrain
+  - first:
+      1: 100530
+    second: rightLeg1_ParentToWorldNull
+  - first:
+      1: 100532
+    second: rightLeg1_poleVectCounterAim
+  - first:
+      1: 100534
+    second: rightLeg1_RigAim
+  - first:
+      1: 100536
+    second: rightLeg1_RigFoot
+  - first:
+      1: 100538
+    second: rightLeg1_Rigging
+  - first:
+      1: 100540
+    second: rightLeg1_RigJoints
+  - first:
+      1: 100542
+    second: rightLeg1_RigLowerLeg
+  - first:
+      1: 100544
+    second: rightLeg1_RigToe
+  - first:
+      1: 100546
+    second: rightLeg1_RigToe_end
+  - first:
+      1: 100548
+    second: rightLeg1_RigToeAim
+  - first:
+      1: 100550
+    second: rightLeg1_RigUpperLeg
+  - first:
+      1: 100552
+    second: rightLeg1_switchIKOut
+  - first:
+      1: 100554
+    second: rightLeg1_ToeBuffer
+  - first:
+      1: 100556
+    second: rightLeg1_ToeControl
+  - first:
+      1: 100558
+    second: rightLeg1_ToeIK
+  - first:
+      1: 100560
+    second: rightLeg1_ToeIKPoleVector
+  - first:
+      1: 100562
+    second: rightLeg1_ToeRaiser
+  - first:
+      1: 100564
+    second: rightLeg1_UpperLegBuffer
+  - first:
+      1: 100566
+    second: rightLeg1_UpperLegControl
+  - first:
+      1: 100568
+    second: rightLeg2_arrowClusters
+  - first:
+      1: 100570
+    second: rightLeg2_AttributesConnectToUpperBody
+  - first:
+      1: 100572
+    second: rightLeg2_distanceDimension1
+  - first:
+      1: 100574
+    second: rightLeg2_DistanceMeasure1
+  - first:
+      1: 100576
+    second: rightLeg2_DistanceMeasure2
+  - first:
+      1: 100578
+    second: rightLeg2_FootArrowPoleVector
+  - first:
+      1: 100580
+    second: rightLeg2_FootBuffer
+  - first:
+      1: 100582
+    second: rightLeg2_FootControl
+  - first:
+      1: 100584
+    second: rightLeg2_footControlSizer
+  - first:
+      1: 100586
+    second: rightLeg2_FootIK
+  - first:
+      1: 100588
+    second: rightLeg2_FootIKPoleVector
+  - first:
+      1: 100590
+    second: rightLeg2_HeelRaiser
+  - first:
+      1: 100592
+    second: rightLeg2_highResJointAimer
+  - first:
+      1: 100594
+    second: rightLeg2_hipTwistAimer
+  - first:
+      1: 100596
+    second: rightLeg2_hipUpVect1
+  - first:
+      1: 100598
+    second: rightLeg2_hipUpVect2
+  - first:
+      1: 100600
+    second: rightLeg2_HiResFoot
+  - first:
+      1: 100602
+    second: rightLeg2_HiResLowerLeg
+  - first:
+      1: 100604
+    second: rightLeg2_HiResLowerLegTwist
+  - first:
+      1: 100606
+    second: rightLeg2_HiResToe
+  - first:
+      1: 100608
+    second: rightLeg2_HiResUpperLeg
+  - first:
+      1: 100610
+    second: rightLeg2_HiResUpperLegTwist
+  - first:
+      1: 100612
+    second: rightLeg2_IKHeelControl
+  - first:
+      1: 100614
+    second: rightLeg2_IKSwitchToePlacer
+  - first:
+      1: 100616
+    second: rightLeg2_LegIKAimed
+  - first:
+      1: 100618
+    second: rightLeg2_LegIKBuffer
+  - first:
+      1: 100620
+    second: rightLeg2_LegIKControl
+  - first:
+      1: 100622
+    second: rightLeg2_LowerLegBuffer
+  - first:
+      1: 100624
+    second: rightLeg2_LowerLegControl
+  - first:
+      1: 100626
+    second: rightLeg2_ParentConstrain
+  - first:
+      1: 100628
+    second: rightLeg2_ParentToWorldNull
+  - first:
+      1: 100630
+    second: rightLeg2_poleVectCounterAim
+  - first:
+      1: 100632
+    second: rightLeg2_RigAim
+  - first:
+      1: 100634
+    second: rightLeg2_RigFoot
+  - first:
+      1: 100636
+    second: rightLeg2_Rigging
+  - first:
+      1: 100638
+    second: rightLeg2_RigJoints
+  - first:
+      1: 100640
+    second: rightLeg2_RigLowerLeg
+  - first:
+      1: 100642
+    second: rightLeg2_RigToe
+  - first:
+      1: 100644
+    second: rightLeg2_RigToe_end
+  - first:
+      1: 100646
+    second: rightLeg2_RigToeAim
+  - first:
+      1: 100648
+    second: rightLeg2_RigUpperLeg
+  - first:
+      1: 100650
+    second: rightLeg2_switchIKOut
+  - first:
+      1: 100652
+    second: rightLeg2_ToeBuffer
+  - first:
+      1: 100654
+    second: rightLeg2_ToeControl
+  - first:
+      1: 100656
+    second: rightLeg2_ToeIK
+  - first:
+      1: 100658
+    second: rightLeg2_ToeIKPoleVector
+  - first:
+      1: 100660
+    second: rightLeg2_ToeRaiser
+  - first:
+      1: 100662
+    second: rightLeg2_UpperLegBuffer
+  - first:
+      1: 100664
+    second: rightLeg2_UpperLegControl
+  - first:
+      1: 100666
+    second: rightThumb1_Control
+  - first:
+      1: 100668
+    second: rightThumb1_ControlBuffer
+  - first:
+      1: 100670
+    second: rightThumb1_Joint1
+  - first:
+      1: 100672
+    second: rightThumb1_Joint2
+  - first:
+      1: 100674
+    second: rightThumb1_Joint3
+  - first:
+      1: 100676
+    second: rightThumb1_ParentConstrain
+  - first:
+      1: 100678
+    second: rightThumb1_rig
+  - first:
+      1: 100680
+    second: TSMG_Cruft
+  - first:
+      1: 100682
+    second: TSMG_IK_Controllers
+  - first:
+      1: 100684
+    second: TSMG_Rig
+  - first:
+      1: 100686
+    second: TSMG_root
+  - first:
+      1: 100688
+    second: TSMG_upper_body
+  - first:
+      1: 100690
+    second: TSMG_upper_body_buffer
+  - first:
+      4: 400000
+    second: group1
+  - first:
+      4: 400002
+    second: head1_AttributesConnectToUpperBody
+  - first:
+      4: 400004
+    second: head1_Buffer
+  - first:
+      4: 400006
+    second: head1_cluster1Handle
+  - first:
+      4: 400008
+    second: head1_Control
+  - first:
+      4: 400010
+    second: head1_head
+  - first:
+      4: 400012
+    second: head1_neck
+  - first:
+      4: 400014
+    second: head1_neckAWUPAimer
+  - first:
+      4: 400016
+    second: head1_neckAWUPLean
+  - first:
+      4: 400018
+    second: head1_neckAWUPTwist
+  - first:
+      4: 400020
+    second: head1_neckAWUPUnTwist
+  - first:
+      4: 400022
+    second: head1_neckBuffer
+  - first:
+      4: 400024
+    second: head1_neckControl
+  - first:
+      4: 400026
+    second: head1_neckSpace
+  - first:
+      4: 400028
+    second: head1_ParentConstrain
+  - first:
+      4: 400030
+    second: head1_ParentToUpperBody
+  - first:
+      4: 400032
+    second: head1_ParentToWorld
+  - first:
+      4: 400034
+    second: head1_RotateToIsolate
+  - first:
+      4: 400036
+    second: head1_rotIsolate
+  - first:
+      4: 400038
+    second: joint1
+  - first:
+      4: 400040
+    second: joint2
+  - first:
+      4: 400042
+    second: joint3
+  - first:
+      4: 400044
+    second: joint4
+  - first:
+      4: 400046
+    second: joint5
+  - first:
+      4: 400048
+    second: joint6
+  - first:
+      4: 400050
+    second: joint7
+  - first:
+      4: 400052
+    second: joint8
+  - first:
+      4: 400054
+    second: joint9
+  - first:
+      4: 400056
+    second: leftArm1_aim22
+  - first:
+      4: 400058
+    second: leftArm1_aimtargetReName
+  - first:
+      4: 400060
+    second: leftArm1_aimWithoutUpVector2_aim
+  - first:
+      4: 400062
+    second: leftArm1_aimWithoutUpVector2_aim1
+  - first:
+      4: 400064
+    second: leftArm1_aimWithoutUpVector2_lean
+  - first:
+      4: 400066
+    second: leftArm1_aimWithoutUpVector2_twist
+  - first:
+      4: 400068
+    second: leftArm1_aimWithoutUpVector_2untwist
+  - first:
+      4: 400070
+    second: leftArm1_aimWithoutUpVector_lean
+  - first:
+      4: 400072
+    second: leftArm1_aimWithoutUpVector_twist
+  - first:
+      4: 400074
+    second: leftArm1_aimWithoutUpVector_untwist
+  - first:
+      4: 400076
+    second: leftArm1_ArmIKBuffer
+  - first:
+      4: 400078
+    second: leftArm1_ArmIKControl
+  - first:
+      4: 400080
+    second: leftArm1_ArmIKHandle
+  - first:
+      4: 400082
+    second: leftArm1_AttributesConnectToUpperBody
+  - first:
+      4: 400084
+    second: leftArm1_ClavicalBuffer
+  - first:
+      4: 400086
+    second: leftArm1_ClavicalControl
+  - first:
+      4: 400088
+    second: leftArm1_distanceDimension5
+  - first:
+      4: 400090
+    second: leftArm1_HandBuffer
+  - first:
+      4: 400092
+    second: leftArm1_HandControl
+  - first:
+      4: 400094
+    second: leftArm1_HiResClavical
+  - first:
+      4: 400096
+    second: leftArm1_HiResHand
+  - first:
+      4: 400098
+    second: leftArm1_HiResLowerArm
+  - first:
+      4: 400100
+    second: leftArm1_HiResLowerArmTwist
+  - first:
+      4: 400102
+    second: leftArm1_HiResUpperArm
+  - first:
+      4: 400104
+    second: leftArm1_HiResUpperArmTwist
+  - first:
+      4: 400106
+    second: leftArm1_locator1
+  - first:
+      4: 400108
+    second: leftArm1_locator2
+  - first:
+      4: 400110
+    second: leftArm1_LowerArmBuffer
+  - first:
+      4: 400112
+    second: leftArm1_LowerArmControl
+  - first:
+      4: 400114
+    second: leftArm1_ParentConstrain
+  - first:
+      4: 400116
+    second: leftArm1_ParentToWorldNull
+  - first:
+      4: 400118
+    second: leftArm1_Rig_Clavical
+  - first:
+      4: 400120
+    second: leftArm1_Rig_Hand
+  - first:
+      4: 400122
+    second: leftArm1_Rig_LowerArm
+  - first:
+      4: 400124
+    second: leftArm1_Rig_UpperArm
+  - first:
+      4: 400126
+    second: leftArm1_Rigging
+  - first:
+      4: 400128
+    second: leftArm1_RigJoints
+  - first:
+      4: 400130
+    second: leftArm1_UpperArmBuffer
+  - first:
+      4: 400132
+    second: leftArm1_UpperArmControl
+  - first:
+      4: 400134
+    second: leftFinger1_Control
+  - first:
+      4: 400136
+    second: leftFinger1_ControlBuffer
+  - first:
+      4: 400138
+    second: leftFinger1_Joint1
+  - first:
+      4: 400140
+    second: leftFinger1_Joint2
+  - first:
+      4: 400142
+    second: leftFinger1_Joint3
+  - first:
+      4: 400144
+    second: leftFinger1_MetaCarpel
+  - first:
+      4: 400146
+    second: leftFinger1_ParentConstrain
+  - first:
+      4: 400148
+    second: leftFinger1_rig
+  - first:
+      4: 400150
+    second: leftFinger1_upVector
+  - first:
+      4: 400152
+    second: leftLeg1_arrowClusters
+  - first:
+      4: 400154
+    second: leftLeg1_AttributesConnectToUpperBody
+  - first:
+      4: 400156
+    second: leftLeg1_distanceDimension1
+  - first:
+      4: 400158
+    second: leftLeg1_DistanceMeasure1
+  - first:
+      4: 400160
+    second: leftLeg1_DistanceMeasure2
+  - first:
+      4: 400162
+    second: leftLeg1_FootArrowPoleVector
+  - first:
+      4: 400164
+    second: leftLeg1_FootBuffer
+  - first:
+      4: 400166
+    second: leftLeg1_FootControl
+  - first:
+      4: 400168
+    second: leftLeg1_footControlSizer
+  - first:
+      4: 400170
+    second: leftLeg1_FootIK
+  - first:
+      4: 400172
+    second: leftLeg1_FootIKPoleVector
+  - first:
+      4: 400174
+    second: leftLeg1_HeelRaiser
+  - first:
+      4: 400176
+    second: leftLeg1_highResJointAimer
+  - first:
+      4: 400178
+    second: leftLeg1_hipTwistAimer
+  - first:
+      4: 400180
+    second: leftLeg1_hipUpVect1
+  - first:
+      4: 400182
+    second: leftLeg1_hipUpVect2
+  - first:
+      4: 400184
+    second: leftLeg1_HiResFoot
+  - first:
+      4: 400186
+    second: leftLeg1_HiResLowerLeg
+  - first:
+      4: 400188
+    second: leftLeg1_HiResLowerLegTwist
+  - first:
+      4: 400190
+    second: leftLeg1_HiResToe
+  - first:
+      4: 400192
+    second: leftLeg1_HiResUpperLeg
+  - first:
+      4: 400194
+    second: leftLeg1_HiResUpperLegTwist
+  - first:
+      4: 400196
+    second: leftLeg1_IKHeelControl
+  - first:
+      4: 400198
+    second: leftLeg1_IKSwitchToePlacer
+  - first:
+      4: 400200
+    second: leftLeg1_LegIKAimed
+  - first:
+      4: 400202
+    second: leftLeg1_LegIKBuffer
+  - first:
+      4: 400204
+    second: leftLeg1_LegIKControl
+  - first:
+      4: 400206
+    second: leftLeg1_LowerLegBuffer
+  - first:
+      4: 400208
+    second: leftLeg1_LowerLegControl
+  - first:
+      4: 400210
+    second: leftLeg1_ParentConstrain
+  - first:
+      4: 400212
+    second: leftLeg1_ParentToWorldNull
+  - first:
+      4: 400214
+    second: leftLeg1_poleVectCounterAim
+  - first:
+      4: 400216
+    second: leftLeg1_RigAim
+  - first:
+      4: 400218
+    second: leftLeg1_RigFoot
+  - first:
+      4: 400220
+    second: leftLeg1_Rigging
+  - first:
+      4: 400222
+    second: leftLeg1_RigJoints
+  - first:
+      4: 400224
+    second: leftLeg1_RigLowerLeg
+  - first:
+      4: 400226
+    second: leftLeg1_RigToe
+  - first:
+      4: 400228
+    second: leftLeg1_RigToe_end
+  - first:
+      4: 400230
+    second: leftLeg1_RigToeAim
+  - first:
+      4: 400232
+    second: leftLeg1_RigUpperLeg
+  - first:
+      4: 400234
+    second: leftLeg1_switchIKOut
+  - first:
+      4: 400236
+    second: leftLeg1_ToeBuffer
+  - first:
+      4: 400238
+    second: leftLeg1_ToeControl
+  - first:
+      4: 400240
+    second: leftLeg1_ToeIK
+  - first:
+      4: 400242
+    second: leftLeg1_ToeIKPoleVector
+  - first:
+      4: 400244
+    second: leftLeg1_ToeRaiser
+  - first:
+      4: 400246
+    second: leftLeg1_UpperLegBuffer
+  - first:
+      4: 400248
+    second: leftLeg1_UpperLegControl
+  - first:
+      4: 400250
+    second: leftLeg2_arrowClusters
+  - first:
+      4: 400252
+    second: leftLeg2_AttributesConnectToUpperBody
+  - first:
+      4: 400254
+    second: leftLeg2_distanceDimension1
+  - first:
+      4: 400256
+    second: leftLeg2_DistanceMeasure1
+  - first:
+      4: 400258
+    second: leftLeg2_DistanceMeasure2
+  - first:
+      4: 400260
+    second: leftLeg2_FootArrowPoleVector
+  - first:
+      4: 400262
+    second: leftLeg2_FootBuffer
+  - first:
+      4: 400264
+    second: leftLeg2_FootControl
+  - first:
+      4: 400266
+    second: leftLeg2_footControlSizer
+  - first:
+      4: 400268
+    second: leftLeg2_FootIK
+  - first:
+      4: 400270
+    second: leftLeg2_FootIKPoleVector
+  - first:
+      4: 400272
+    second: leftLeg2_HeelRaiser
+  - first:
+      4: 400274
+    second: leftLeg2_highResJointAimer
+  - first:
+      4: 400276
+    second: leftLeg2_hipTwistAimer
+  - first:
+      4: 400278
+    second: leftLeg2_hipUpVect1
+  - first:
+      4: 400280
+    second: leftLeg2_hipUpVect2
+  - first:
+      4: 400282
+    second: leftLeg2_HiResFoot
+  - first:
+      4: 400284
+    second: leftLeg2_HiResLowerLeg
+  - first:
+      4: 400286
+    second: leftLeg2_HiResLowerLegTwist
+  - first:
+      4: 400288
+    second: leftLeg2_HiResToe
+  - first:
+      4: 400290
+    second: leftLeg2_HiResUpperLeg
+  - first:
+      4: 400292
+    second: leftLeg2_HiResUpperLegTwist
+  - first:
+      4: 400294
+    second: leftLeg2_IKHeelControl
+  - first:
+      4: 400296
+    second: leftLeg2_IKSwitchToePlacer
+  - first:
+      4: 400298
+    second: leftLeg2_LegIKAimed
+  - first:
+      4: 400300
+    second: leftLeg2_LegIKBuffer
+  - first:
+      4: 400302
+    second: leftLeg2_LegIKControl
+  - first:
+      4: 400304
+    second: leftLeg2_LowerLegBuffer
+  - first:
+      4: 400306
+    second: leftLeg2_LowerLegControl
+  - first:
+      4: 400308
+    second: leftLeg2_ParentConstrain
+  - first:
+      4: 400310
+    second: leftLeg2_ParentToWorldNull
+  - first:
+      4: 400312
+    second: leftLeg2_poleVectCounterAim
+  - first:
+      4: 400314
+    second: leftLeg2_RigAim
+  - first:
+      4: 400316
+    second: leftLeg2_RigFoot
+  - first:
+      4: 400318
+    second: leftLeg2_Rigging
+  - first:
+      4: 400320
+    second: leftLeg2_RigJoints
+  - first:
+      4: 400322
+    second: leftLeg2_RigLowerLeg
+  - first:
+      4: 400324
+    second: leftLeg2_RigToe
+  - first:
+      4: 400326
+    second: leftLeg2_RigToe_end
+  - first:
+      4: 400328
+    second: leftLeg2_RigToeAim
+  - first:
+      4: 400330
+    second: leftLeg2_RigUpperLeg
+  - first:
+      4: 400332
+    second: leftLeg2_switchIKOut
+  - first:
+      4: 400334
+    second: leftLeg2_ToeBuffer
+  - first:
+      4: 400336
+    second: leftLeg2_ToeControl
+  - first:
+      4: 400338
+    second: leftLeg2_ToeIK
+  - first:
+      4: 400340
+    second: leftLeg2_ToeIKPoleVector
+  - first:
+      4: 400342
+    second: leftLeg2_ToeRaiser
+  - first:
+      4: 400344
+    second: leftLeg2_UpperLegBuffer
+  - first:
+      4: 400346
+    second: leftLeg2_UpperLegControl
+  - first:
+      4: 400348
+    second: leftThumb1_Control
+  - first:
+      4: 400350
+    second: leftThumb1_ControlBuffer
+  - first:
+      4: 400352
+    second: leftThumb1_Joint1
+  - first:
+      4: 400354
+    second: leftThumb1_Joint2
+  - first:
+      4: 400356
+    second: leftThumb1_Joint3
+  - first:
+      4: 400358
+    second: leftThumb1_ParentConstrain
+  - first:
+      4: 400360
+    second: leftThumb1_rig
+  - first:
+      4: 400362
+    second: //RootNode
+  - first:
+      4: 400364
+    second: nurbsCircle1
+  - first:
+      4: 400366
+    second: nurbsCircle2
+  - first:
+      4: 400368
+    second: nurbsCircle3
+  - first:
+      4: 400370
+    second: nurbsCircle4
+  - first:
+      4: 400372
+    second: polySurface24
+  - first:
+      4: 400374
+    second: rightArm1_aim22
+  - first:
+      4: 400376
+    second: rightArm1_aimtargetReName
+  - first:
+      4: 400378
+    second: rightArm1_aimWithoutUpVector2_aim
+  - first:
+      4: 400380
+    second: rightArm1_aimWithoutUpVector2_aim1
+  - first:
+      4: 400382
+    second: rightArm1_aimWithoutUpVector2_lean
+  - first:
+      4: 400384
+    second: rightArm1_aimWithoutUpVector2_twist
+  - first:
+      4: 400386
+    second: rightArm1_aimWithoutUpVector_2untwist
+  - first:
+      4: 400388
+    second: rightArm1_aimWithoutUpVector_lean
+  - first:
+      4: 400390
+    second: rightArm1_aimWithoutUpVector_twist
+  - first:
+      4: 400392
+    second: rightArm1_aimWithoutUpVector_untwist
+  - first:
+      4: 400394
+    second: rightArm1_ArmIKBuffer
+  - first:
+      4: 400396
+    second: rightArm1_ArmIKControl
+  - first:
+      4: 400398
+    second: rightArm1_ArmIKHandle
+  - first:
+      4: 400400
+    second: rightArm1_AttributesConnectToUpperBody
+  - first:
+      4: 400402
+    second: rightArm1_ClavicalBuffer
+  - first:
+      4: 400404
+    second: rightArm1_ClavicalControl
+  - first:
+      4: 400406
+    second: rightArm1_distanceDimension5
+  - first:
+      4: 400408
+    second: rightArm1_HandBuffer
+  - first:
+      4: 400410
+    second: rightArm1_HandControl
+  - first:
+      4: 400412
+    second: rightArm1_HiResClavical
+  - first:
+      4: 400414
+    second: rightArm1_HiResHand
+  - first:
+      4: 400416
+    second: rightArm1_HiResLowerArm
+  - first:
+      4: 400418
+    second: rightArm1_HiResLowerArmTwist
+  - first:
+      4: 400420
+    second: rightArm1_HiResUpperArm
+  - first:
+      4: 400422
+    second: rightArm1_HiResUpperArmTwist
+  - first:
+      4: 400424
+    second: rightArm1_locator1
+  - first:
+      4: 400426
+    second: rightArm1_locator2
+  - first:
+      4: 400428
+    second: rightArm1_LowerArmBuffer
+  - first:
+      4: 400430
+    second: rightArm1_LowerArmControl
+  - first:
+      4: 400432
+    second: rightArm1_ParentConstrain
+  - first:
+      4: 400434
+    second: rightArm1_ParentToWorldNull
+  - first:
+      4: 400436
+    second: rightArm1_Rig_Clavical
+  - first:
+      4: 400438
+    second: rightArm1_Rig_Hand
+  - first:
+      4: 400440
+    second: rightArm1_Rig_LowerArm
+  - first:
+      4: 400442
+    second: rightArm1_Rig_UpperArm
+  - first:
+      4: 400444
+    second: rightArm1_Rigging
+  - first:
+      4: 400446
+    second: rightArm1_RigJoints
+  - first:
+      4: 400448
+    second: rightArm1_UpperArmBuffer
+  - first:
+      4: 400450
+    second: rightArm1_UpperArmControl
+  - first:
+      4: 400452
+    second: rightFinger1_Control
+  - first:
+      4: 400454
+    second: rightFinger1_ControlBuffer
+  - first:
+      4: 400456
+    second: rightFinger1_Joint1
+  - first:
+      4: 400458
+    second: rightFinger1_Joint2
+  - first:
+      4: 400460
+    second: rightFinger1_Joint3
+  - first:
+      4: 400462
+    second: rightFinger1_MetaCarpel
+  - first:
+      4: 400464
+    second: rightFinger1_ParentConstrain
+  - first:
+      4: 400466
+    second: rightFinger1_rig
+  - first:
+      4: 400468
+    second: rightFinger1_upVector
+  - first:
+      4: 400470
+    second: rightLeg1_arrowClusters
+  - first:
+      4: 400472
+    second: rightLeg1_AttributesConnectToUpperBody
+  - first:
+      4: 400474
+    second: rightLeg1_distanceDimension1
+  - first:
+      4: 400476
+    second: rightLeg1_DistanceMeasure1
+  - first:
+      4: 400478
+    second: rightLeg1_DistanceMeasure2
+  - first:
+      4: 400480
+    second: rightLeg1_FootArrowPoleVector
+  - first:
+      4: 400482
+    second: rightLeg1_FootBuffer
+  - first:
+      4: 400484
+    second: rightLeg1_FootControl
+  - first:
+      4: 400486
+    second: rightLeg1_footControlSizer
+  - first:
+      4: 400488
+    second: rightLeg1_FootIK
+  - first:
+      4: 400490
+    second: rightLeg1_FootIKPoleVector
+  - first:
+      4: 400492
+    second: rightLeg1_HeelRaiser
+  - first:
+      4: 400494
+    second: rightLeg1_highResJointAimer
+  - first:
+      4: 400496
+    second: rightLeg1_hipTwistAimer
+  - first:
+      4: 400498
+    second: rightLeg1_hipUpVect1
+  - first:
+      4: 400500
+    second: rightLeg1_hipUpVect2
+  - first:
+      4: 400502
+    second: rightLeg1_HiResFoot
+  - first:
+      4: 400504
+    second: rightLeg1_HiResLowerLeg
+  - first:
+      4: 400506
+    second: rightLeg1_HiResLowerLegTwist
+  - first:
+      4: 400508
+    second: rightLeg1_HiResToe
+  - first:
+      4: 400510
+    second: rightLeg1_HiResUpperLeg
+  - first:
+      4: 400512
+    second: rightLeg1_HiResUpperLegTwist
+  - first:
+      4: 400514
+    second: rightLeg1_IKHeelControl
+  - first:
+      4: 400516
+    second: rightLeg1_IKSwitchToePlacer
+  - first:
+      4: 400518
+    second: rightLeg1_LegIKAimed
+  - first:
+      4: 400520
+    second: rightLeg1_LegIKBuffer
+  - first:
+      4: 400522
+    second: rightLeg1_LegIKControl
+  - first:
+      4: 400524
+    second: rightLeg1_LowerLegBuffer
+  - first:
+      4: 400526
+    second: rightLeg1_LowerLegControl
+  - first:
+      4: 400528
+    second: rightLeg1_ParentConstrain
+  - first:
+      4: 400530
+    second: rightLeg1_ParentToWorldNull
+  - first:
+      4: 400532
+    second: rightLeg1_poleVectCounterAim
+  - first:
+      4: 400534
+    second: rightLeg1_RigAim
+  - first:
+      4: 400536
+    second: rightLeg1_RigFoot
+  - first:
+      4: 400538
+    second: rightLeg1_Rigging
+  - first:
+      4: 400540
+    second: rightLeg1_RigJoints
+  - first:
+      4: 400542
+    second: rightLeg1_RigLowerLeg
+  - first:
+      4: 400544
+    second: rightLeg1_RigToe
+  - first:
+      4: 400546
+    second: rightLeg1_RigToe_end
+  - first:
+      4: 400548
+    second: rightLeg1_RigToeAim
+  - first:
+      4: 400550
+    second: rightLeg1_RigUpperLeg
+  - first:
+      4: 400552
+    second: rightLeg1_switchIKOut
+  - first:
+      4: 400554
+    second: rightLeg1_ToeBuffer
+  - first:
+      4: 400556
+    second: rightLeg1_ToeControl
+  - first:
+      4: 400558
+    second: rightLeg1_ToeIK
+  - first:
+      4: 400560
+    second: rightLeg1_ToeIKPoleVector
+  - first:
+      4: 400562
+    second: rightLeg1_ToeRaiser
+  - first:
+      4: 400564
+    second: rightLeg1_UpperLegBuffer
+  - first:
+      4: 400566
+    second: rightLeg1_UpperLegControl
+  - first:
+      4: 400568
+    second: rightLeg2_arrowClusters
+  - first:
+      4: 400570
+    second: rightLeg2_AttributesConnectToUpperBody
+  - first:
+      4: 400572
+    second: rightLeg2_distanceDimension1
+  - first:
+      4: 400574
+    second: rightLeg2_DistanceMeasure1
+  - first:
+      4: 400576
+    second: rightLeg2_DistanceMeasure2
+  - first:
+      4: 400578
+    second: rightLeg2_FootArrowPoleVector
+  - first:
+      4: 400580
+    second: rightLeg2_FootBuffer
+  - first:
+      4: 400582
+    second: rightLeg2_FootControl
+  - first:
+      4: 400584
+    second: rightLeg2_footControlSizer
+  - first:
+      4: 400586
+    second: rightLeg2_FootIK
+  - first:
+      4: 400588
+    second: rightLeg2_FootIKPoleVector
+  - first:
+      4: 400590
+    second: rightLeg2_HeelRaiser
+  - first:
+      4: 400592
+    second: rightLeg2_highResJointAimer
+  - first:
+      4: 400594
+    second: rightLeg2_hipTwistAimer
+  - first:
+      4: 400596
+    second: rightLeg2_hipUpVect1
+  - first:
+      4: 400598
+    second: rightLeg2_hipUpVect2
+  - first:
+      4: 400600
+    second: rightLeg2_HiResFoot
+  - first:
+      4: 400602
+    second: rightLeg2_HiResLowerLeg
+  - first:
+      4: 400604
+    second: rightLeg2_HiResLowerLegTwist
+  - first:
+      4: 400606
+    second: rightLeg2_HiResToe
+  - first:
+      4: 400608
+    second: rightLeg2_HiResUpperLeg
+  - first:
+      4: 400610
+    second: rightLeg2_HiResUpperLegTwist
+  - first:
+      4: 400612
+    second: rightLeg2_IKHeelControl
+  - first:
+      4: 400614
+    second: rightLeg2_IKSwitchToePlacer
+  - first:
+      4: 400616
+    second: rightLeg2_LegIKAimed
+  - first:
+      4: 400618
+    second: rightLeg2_LegIKBuffer
+  - first:
+      4: 400620
+    second: rightLeg2_LegIKControl
+  - first:
+      4: 400622
+    second: rightLeg2_LowerLegBuffer
+  - first:
+      4: 400624
+    second: rightLeg2_LowerLegControl
+  - first:
+      4: 400626
+    second: rightLeg2_ParentConstrain
+  - first:
+      4: 400628
+    second: rightLeg2_ParentToWorldNull
+  - first:
+      4: 400630
+    second: rightLeg2_poleVectCounterAim
+  - first:
+      4: 400632
+    second: rightLeg2_RigAim
+  - first:
+      4: 400634
+    second: rightLeg2_RigFoot
+  - first:
+      4: 400636
+    second: rightLeg2_Rigging
+  - first:
+      4: 400638
+    second: rightLeg2_RigJoints
+  - first:
+      4: 400640
+    second: rightLeg2_RigLowerLeg
+  - first:
+      4: 400642
+    second: rightLeg2_RigToe
+  - first:
+      4: 400644
+    second: rightLeg2_RigToe_end
+  - first:
+      4: 400646
+    second: rightLeg2_RigToeAim
+  - first:
+      4: 400648
+    second: rightLeg2_RigUpperLeg
+  - first:
+      4: 400650
+    second: rightLeg2_switchIKOut
+  - first:
+      4: 400652
+    second: rightLeg2_ToeBuffer
+  - first:
+      4: 400654
+    second: rightLeg2_ToeControl
+  - first:
+      4: 400656
+    second: rightLeg2_ToeIK
+  - first:
+      4: 400658
+    second: rightLeg2_ToeIKPoleVector
+  - first:
+      4: 400660
+    second: rightLeg2_ToeRaiser
+  - first:
+      4: 400662
+    second: rightLeg2_UpperLegBuffer
+  - first:
+      4: 400664
+    second: rightLeg2_UpperLegControl
+  - first:
+      4: 400666
+    second: rightThumb1_Control
+  - first:
+      4: 400668
+    second: rightThumb1_ControlBuffer
+  - first:
+      4: 400670
+    second: rightThumb1_Joint1
+  - first:
+      4: 400672
+    second: rightThumb1_Joint2
+  - first:
+      4: 400674
+    second: rightThumb1_Joint3
+  - first:
+      4: 400676
+    second: rightThumb1_ParentConstrain
+  - first:
+      4: 400678
+    second: rightThumb1_rig
+  - first:
+      4: 400680
+    second: TSMG_Cruft
+  - first:
+      4: 400682
+    second: TSMG_IK_Controllers
+  - first:
+      4: 400684
+    second: TSMG_Rig
+  - first:
+      4: 400686
+    second: TSMG_root
+  - first:
+      4: 400688
+    second: TSMG_upper_body
+  - first:
+      4: 400690
+    second: TSMG_upper_body_buffer
+  - first:
+      43: 4300000
+    second: polySurface24
+  - first:
+      74: 7400000
+    second: look around
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: polySurface24
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blinn3
+    second: {fileID: 2100000, guid: ba9c17139f8b4fd38788f13f1750a88e, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    aCLCompressionLevel: 3
+    aCLCurvePrecision: 0.01
+    aCLFastSampleMode: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 18
+      name: look around
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1
+      lastFrame: 72
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      lockToRoot: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      intervals: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: joint1
+        weight: 1
+      - path: joint1/group1
+        weight: 1
+      - path: joint1/group1/nurbsCircle1
+        weight: 1
+      - path: joint1/group1/nurbsCircle2
+        weight: 1
+      - path: joint1/group1/nurbsCircle3
+        weight: 1
+      - path: joint1/group1/nurbsCircle4
+        weight: 1
+      - path: joint1/joint2
+        weight: 1
+      - path: joint1/joint2/head1_neck
+        weight: 1
+      - path: joint1/joint2/head1_neck/head1_head
+        weight: 1
+      - path: joint1/joint2/head1_neck/head1_head/joint3
+        weight: 1
+      - path: joint1/joint2/head1_neck/head1_head/joint4
+        weight: 1
+      - path: joint1/joint2/head1_neck/head1_head/joint5
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftFinger1_MetaCarpel
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftFinger1_MetaCarpel/leftFinger1_Joint1
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftFinger1_MetaCarpel/leftFinger1_Joint1/leftFinger1_Joint2
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftFinger1_MetaCarpel/leftFinger1_Joint1/leftFinger1_Joint2/leftFinger1_Joint3
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftThumb1_Joint1
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftThumb1_Joint1/leftThumb1_Joint2
+        weight: 1
+      - path: joint1/joint2/leftArm1_HiResClavical/leftArm1_HiResUpperArm/leftArm1_HiResUpperArmTwist/leftArm1_HiResLowerArm/leftArm1_HiResLowerArmTwist/leftArm1_HiResHand/leftThumb1_Joint1/leftThumb1_Joint2/leftThumb1_Joint3
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightFinger1_MetaCarpel
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightFinger1_MetaCarpel/rightFinger1_Joint1
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightFinger1_MetaCarpel/rightFinger1_Joint1/rightFinger1_Joint2
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightFinger1_MetaCarpel/rightFinger1_Joint1/rightFinger1_Joint2/rightFinger1_Joint3
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightThumb1_Joint1
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightThumb1_Joint1/rightThumb1_Joint2
+        weight: 1
+      - path: joint1/joint2/rightArm1_HiResClavical/rightArm1_HiResUpperArm/rightArm1_HiResUpperArmTwist/rightArm1_HiResLowerArm/rightArm1_HiResLowerArmTwist/rightArm1_HiResHand/rightThumb1_Joint1/rightThumb1_Joint2/rightThumb1_Joint3
+        weight: 1
+      - path: joint1/joint6
+        weight: 1
+      - path: joint1/joint7
+        weight: 1
+      - path: joint1/joint8
+        weight: 1
+      - path: joint1/joint9
+        weight: 1
+      - path: joint1/leftLeg1_HiResUpperLeg
+        weight: 1
+      - path: joint1/leftLeg1_HiResUpperLeg/leftLeg1_HiResUpperLegTwist
+        weight: 1
+      - path: joint1/leftLeg1_HiResUpperLeg/leftLeg1_HiResUpperLegTwist/leftLeg1_HiResLowerLeg
+        weight: 1
+      - path: joint1/leftLeg1_HiResUpperLeg/leftLeg1_HiResUpperLegTwist/leftLeg1_HiResLowerLeg/leftLeg1_HiResLowerLegTwist
+        weight: 1
+      - path: joint1/leftLeg1_HiResUpperLeg/leftLeg1_HiResUpperLegTwist/leftLeg1_HiResLowerLeg/leftLeg1_HiResLowerLegTwist/leftLeg1_HiResFoot
+        weight: 1
+      - path: joint1/leftLeg1_HiResUpperLeg/leftLeg1_HiResUpperLegTwist/leftLeg1_HiResLowerLeg/leftLeg1_HiResLowerLegTwist/leftLeg1_HiResFoot/leftLeg1_HiResToe
+        weight: 1
+      - path: joint1/leftLeg2_HiResUpperLeg
+        weight: 1
+      - path: joint1/leftLeg2_HiResUpperLeg/leftLeg2_HiResUpperLegTwist
+        weight: 1
+      - path: joint1/leftLeg2_HiResUpperLeg/leftLeg2_HiResUpperLegTwist/leftLeg2_HiResLowerLeg
+        weight: 1
+      - path: joint1/leftLeg2_HiResUpperLeg/leftLeg2_HiResUpperLegTwist/leftLeg2_HiResLowerLeg/leftLeg2_HiResLowerLegTwist
+        weight: 1
+      - path: joint1/leftLeg2_HiResUpperLeg/leftLeg2_HiResUpperLegTwist/leftLeg2_HiResLowerLeg/leftLeg2_HiResLowerLegTwist/leftLeg2_HiResFoot
+        weight: 1
+      - path: joint1/leftLeg2_HiResUpperLeg/leftLeg2_HiResUpperLegTwist/leftLeg2_HiResLowerLeg/leftLeg2_HiResLowerLegTwist/leftLeg2_HiResFoot/leftLeg2_HiResToe
+        weight: 1
+      - path: joint1/rightLeg1_HiResUpperLeg
+        weight: 1
+      - path: joint1/rightLeg1_HiResUpperLeg/rightLeg1_HiResUpperLegTwist
+        weight: 1
+      - path: joint1/rightLeg1_HiResUpperLeg/rightLeg1_HiResUpperLegTwist/rightLeg1_HiResLowerLeg
+        weight: 1
+      - path: joint1/rightLeg1_HiResUpperLeg/rightLeg1_HiResUpperLegTwist/rightLeg1_HiResLowerLeg/rightLeg1_HiResLowerLegTwist
+        weight: 1
+      - path: joint1/rightLeg1_HiResUpperLeg/rightLeg1_HiResUpperLegTwist/rightLeg1_HiResLowerLeg/rightLeg1_HiResLowerLegTwist/rightLeg1_HiResFoot
+        weight: 1
+      - path: joint1/rightLeg1_HiResUpperLeg/rightLeg1_HiResUpperLegTwist/rightLeg1_HiResLowerLeg/rightLeg1_HiResLowerLegTwist/rightLeg1_HiResFoot/rightLeg1_HiResToe
+        weight: 1
+      - path: joint1/rightLeg2_HiResUpperLeg
+        weight: 1
+      - path: joint1/rightLeg2_HiResUpperLeg/rightLeg2_HiResUpperLegTwist
+        weight: 1
+      - path: joint1/rightLeg2_HiResUpperLeg/rightLeg2_HiResUpperLegTwist/rightLeg2_HiResLowerLeg
+        weight: 1
+      - path: joint1/rightLeg2_HiResUpperLeg/rightLeg2_HiResUpperLegTwist/rightLeg2_HiResLowerLeg/rightLeg2_HiResLowerLegTwist
+        weight: 1
+      - path: joint1/rightLeg2_HiResUpperLeg/rightLeg2_HiResUpperLegTwist/rightLeg2_HiResLowerLeg/rightLeg2_HiResLowerLegTwist/rightLeg2_HiResFoot
+        weight: 1
+      - path: joint1/rightLeg2_HiResUpperLeg/rightLeg2_HiResUpperLegTwist/rightLeg2_HiResLowerLeg/rightLeg2_HiResLowerLegTwist/rightLeg2_HiResFoot/rightLeg2_HiResToe
+        weight: 1
+      - path: polySurface24
+        weight: 1
+      - path: TSMG_Rig
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckAWUPAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckAWUPTwist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckAWUPTwist/head1_neckAWUPLean
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckAWUPTwist/head1_neckAWUPLean/head1_neckAWUPUnTwist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckControl/head1_Buffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckControl/head1_Buffer/head1_Control
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentConstrain/head1_neckSpace/head1_neckBuffer/head1_neckControl/head1_Buffer/head1_RotateToIsolate
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentToWorld
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/head1_ParentToWorld/head1_cluster1Handle
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_aimtargetReName
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_locator1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_UpperArmControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_UpperArmControl/leftArm1_LowerArmBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_UpperArmControl/leftArm1_LowerArmBuffer/leftArm1_LowerArmControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_UpperArmControl/leftArm1_LowerArmBuffer/leftArm1_LowerArmControl/leftArm1_HandBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_ClavicalBuffer/leftArm1_ClavicalControl/leftArm1_UpperArmBuffer/leftArm1_UpperArmControl/leftArm1_LowerArmBuffer/leftArm1_LowerArmControl/leftArm1_HandBuffer/leftArm1_HandControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_aimWithoutUpVector_twist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_aimWithoutUpVector_twist/leftArm1_aimWithoutUpVector_lean
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_aimWithoutUpVector_twist/leftArm1_aimWithoutUpVector_lean/leftArm1_aimWithoutUpVector_untwist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_aimWithoutUpVector2_aim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_Rig_Hand
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_Rig_Hand/leftArm1_aim22
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_Rig_Hand/leftArm1_aimWithoutUpVector2_aim1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_Rig_Hand/leftArm1_aimWithoutUpVector2_twist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_Rig_Hand/leftArm1_aimWithoutUpVector2_twist/leftArm1_aimWithoutUpVector2_lean
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftArm1_ParentConstrain/leftArm1_Rigging/leftArm1_RigJoints/leftArm1_Rig_Clavical/leftArm1_Rig_UpperArm/leftArm1_Rig_LowerArm/leftArm1_Rig_Hand/leftArm1_aimWithoutUpVector2_twist/leftArm1_aimWithoutUpVector2_lean/leftArm1_aimWithoutUpVector_2untwist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftFinger1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftFinger1_ParentConstrain/leftFinger1_rig
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftFinger1_ParentConstrain/leftFinger1_rig/leftFinger1_ControlBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftFinger1_ParentConstrain/leftFinger1_rig/leftFinger1_ControlBuffer/leftFinger1_Control
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftFinger1_ParentConstrain/leftFinger1_rig/leftFinger1_upVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_distanceDimension1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_hipTwistAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_hipUpVect2
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigFoot
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigFoot/leftLeg1_IKSwitchToePlacer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigFoot/leftLeg1_RigToe
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigFoot/leftLeg1_RigToe/leftLeg1_RigToe_end
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigFoot/leftLeg1_RigToe/leftLeg1_switchIKOut
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_RigJoints/leftLeg1_RigUpperLeg/leftLeg1_RigLowerLeg/leftLeg1_RigFoot/leftLeg1_RigToeAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_DistanceMeasure1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_highResJointAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_highResJointAimer/leftLeg1_hipUpVect1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl/leftLeg1_LowerLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl/leftLeg1_LowerLegBuffer/leftLeg1_LowerLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl/leftLeg1_LowerLegBuffer/leftLeg1_LowerLegControl/leftLeg1_FootBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl/leftLeg1_LowerLegBuffer/leftLeg1_LowerLegControl/leftLeg1_FootBuffer/leftLeg1_FootControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl/leftLeg1_LowerLegBuffer/leftLeg1_LowerLegControl/leftLeg1_FootBuffer/leftLeg1_FootControl/leftLeg1_ToeBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg1_ParentConstrain/leftLeg1_Rigging/leftLeg1_UpperLegBuffer/leftLeg1_UpperLegControl/leftLeg1_LowerLegBuffer/leftLeg1_LowerLegControl/leftLeg1_FootBuffer/leftLeg1_FootControl/leftLeg1_ToeBuffer/leftLeg1_ToeControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_distanceDimension1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_hipTwistAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_hipUpVect2
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigFoot
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigFoot/leftLeg2_IKSwitchToePlacer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigFoot/leftLeg2_RigToe
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigFoot/leftLeg2_RigToe/leftLeg2_RigToe_end
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigFoot/leftLeg2_RigToe/leftLeg2_switchIKOut
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_RigJoints/leftLeg2_RigUpperLeg/leftLeg2_RigLowerLeg/leftLeg2_RigFoot/leftLeg2_RigToeAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_DistanceMeasure1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_highResJointAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_highResJointAimer/leftLeg2_hipUpVect1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl/leftLeg2_LowerLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl/leftLeg2_LowerLegBuffer/leftLeg2_LowerLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl/leftLeg2_LowerLegBuffer/leftLeg2_LowerLegControl/leftLeg2_FootBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl/leftLeg2_LowerLegBuffer/leftLeg2_LowerLegControl/leftLeg2_FootBuffer/leftLeg2_FootControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl/leftLeg2_LowerLegBuffer/leftLeg2_LowerLegControl/leftLeg2_FootBuffer/leftLeg2_FootControl/leftLeg2_ToeBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftLeg2_ParentConstrain/leftLeg2_Rigging/leftLeg2_UpperLegBuffer/leftLeg2_UpperLegControl/leftLeg2_LowerLegBuffer/leftLeg2_LowerLegControl/leftLeg2_FootBuffer/leftLeg2_FootControl/leftLeg2_ToeBuffer/leftLeg2_ToeControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftThumb1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftThumb1_ParentConstrain/leftThumb1_rig
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftThumb1_ParentConstrain/leftThumb1_rig/leftThumb1_ControlBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/leftThumb1_ParentConstrain/leftThumb1_rig/leftThumb1_ControlBuffer/leftThumb1_Control
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_aimtargetReName
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_locator1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_UpperArmControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_UpperArmControl/rightArm1_LowerArmBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_UpperArmControl/rightArm1_LowerArmBuffer/rightArm1_LowerArmControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_UpperArmControl/rightArm1_LowerArmBuffer/rightArm1_LowerArmControl/rightArm1_HandBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_ClavicalBuffer/rightArm1_ClavicalControl/rightArm1_UpperArmBuffer/rightArm1_UpperArmControl/rightArm1_LowerArmBuffer/rightArm1_LowerArmControl/rightArm1_HandBuffer/rightArm1_HandControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_aimWithoutUpVector_twist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_aimWithoutUpVector_twist/rightArm1_aimWithoutUpVector_lean
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_aimWithoutUpVector_twist/rightArm1_aimWithoutUpVector_lean/rightArm1_aimWithoutUpVector_untwist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_aimWithoutUpVector2_aim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_Rig_Hand
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_Rig_Hand/rightArm1_aim22
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_Rig_Hand/rightArm1_aimWithoutUpVector2_aim1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_Rig_Hand/rightArm1_aimWithoutUpVector2_twist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_Rig_Hand/rightArm1_aimWithoutUpVector2_twist/rightArm1_aimWithoutUpVector2_lean
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightArm1_ParentConstrain/rightArm1_Rigging/rightArm1_RigJoints/rightArm1_Rig_Clavical/rightArm1_Rig_UpperArm/rightArm1_Rig_LowerArm/rightArm1_Rig_Hand/rightArm1_aimWithoutUpVector2_twist/rightArm1_aimWithoutUpVector2_lean/rightArm1_aimWithoutUpVector_2untwist
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightFinger1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightFinger1_ParentConstrain/rightFinger1_rig
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightFinger1_ParentConstrain/rightFinger1_rig/rightFinger1_ControlBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightFinger1_ParentConstrain/rightFinger1_rig/rightFinger1_ControlBuffer/rightFinger1_Control
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightFinger1_ParentConstrain/rightFinger1_rig/rightFinger1_upVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_distanceDimension1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_hipTwistAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_hipUpVect2
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigFoot
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigFoot/rightLeg1_IKSwitchToePlacer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigFoot/rightLeg1_RigToe
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigFoot/rightLeg1_RigToe/rightLeg1_RigToe_end
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigFoot/rightLeg1_RigToe/rightLeg1_switchIKOut
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_RigJoints/rightLeg1_RigUpperLeg/rightLeg1_RigLowerLeg/rightLeg1_RigFoot/rightLeg1_RigToeAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_DistanceMeasure1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_highResJointAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_highResJointAimer/rightLeg1_hipUpVect1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl/rightLeg1_LowerLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl/rightLeg1_LowerLegBuffer/rightLeg1_LowerLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl/rightLeg1_LowerLegBuffer/rightLeg1_LowerLegControl/rightLeg1_FootBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl/rightLeg1_LowerLegBuffer/rightLeg1_LowerLegControl/rightLeg1_FootBuffer/rightLeg1_FootControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl/rightLeg1_LowerLegBuffer/rightLeg1_LowerLegControl/rightLeg1_FootBuffer/rightLeg1_FootControl/rightLeg1_ToeBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg1_ParentConstrain/rightLeg1_Rigging/rightLeg1_UpperLegBuffer/rightLeg1_UpperLegControl/rightLeg1_LowerLegBuffer/rightLeg1_LowerLegControl/rightLeg1_FootBuffer/rightLeg1_FootControl/rightLeg1_ToeBuffer/rightLeg1_ToeControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_AttributesConnectToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_distanceDimension1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_hipTwistAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_hipUpVect2
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigFoot
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigFoot/rightLeg2_IKSwitchToePlacer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigFoot/rightLeg2_RigToe
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigFoot/rightLeg2_RigToe/rightLeg2_RigToe_end
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigFoot/rightLeg2_RigToe/rightLeg2_switchIKOut
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_RigJoints/rightLeg2_RigUpperLeg/rightLeg2_RigLowerLeg/rightLeg2_RigFoot/rightLeg2_RigToeAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_DistanceMeasure1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_highResJointAimer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_highResJointAimer/rightLeg2_hipUpVect1
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl/rightLeg2_LowerLegBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl/rightLeg2_LowerLegBuffer/rightLeg2_LowerLegControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl/rightLeg2_LowerLegBuffer/rightLeg2_LowerLegControl/rightLeg2_FootBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl/rightLeg2_LowerLegBuffer/rightLeg2_LowerLegControl/rightLeg2_FootBuffer/rightLeg2_FootControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl/rightLeg2_LowerLegBuffer/rightLeg2_LowerLegControl/rightLeg2_FootBuffer/rightLeg2_FootControl/rightLeg2_ToeBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightLeg2_ParentConstrain/rightLeg2_Rigging/rightLeg2_UpperLegBuffer/rightLeg2_UpperLegControl/rightLeg2_LowerLegBuffer/rightLeg2_LowerLegControl/rightLeg2_FootBuffer/rightLeg2_FootControl/rightLeg2_ToeBuffer/rightLeg2_ToeControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightThumb1_ParentConstrain
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightThumb1_ParentConstrain/rightThumb1_rig
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightThumb1_ParentConstrain/rightThumb1_rig/rightThumb1_ControlBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_Cruft/rightThumb1_ParentConstrain/rightThumb1_rig/rightThumb1_ControlBuffer/rightThumb1_Control
+        weight: 1
+      - path: TSMG_Rig/TSMG_root
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftArm1_ParentToWorldNull
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftArm1_ParentToWorldNull/leftArm1_ArmIKBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftArm1_ParentToWorldNull/leftArm1_ArmIKBuffer/leftArm1_ArmIKControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftArm1_ParentToWorldNull/leftArm1_ArmIKBuffer/leftArm1_ArmIKControl/leftArm1_ArmIKHandle
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftArm1_ParentToWorldNull/leftArm1_ArmIKBuffer/leftArm1_ArmIKControl/leftArm1_locator2
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftArm1_ParentToWorldNull/leftArm1_distanceDimension5
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_arrowClusters
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_arrowClusters/leftLeg1_footControlSizer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_HeelRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_HeelRaiser/leftLeg1_IKHeelControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_HeelRaiser/leftLeg1_IKHeelControl/leftLeg1_DistanceMeasure2
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_HeelRaiser/leftLeg1_IKHeelControl/leftLeg1_FootIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_HeelRaiser/leftLeg1_IKHeelControl/leftLeg1_FootIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_poleVectCounterAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_poleVectCounterAim/leftLeg1_FootArrowPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_ToeRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_ToeRaiser/leftLeg1_ToeIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg1_ParentToWorldNull/leftLeg1_LegIKBuffer/leftLeg1_LegIKControl/leftLeg1_LegIKAimed/leftLeg1_ToeRaiser/leftLeg1_ToeIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_arrowClusters
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_arrowClusters/leftLeg2_footControlSizer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_HeelRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_HeelRaiser/leftLeg2_IKHeelControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_HeelRaiser/leftLeg2_IKHeelControl/leftLeg2_DistanceMeasure2
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_HeelRaiser/leftLeg2_IKHeelControl/leftLeg2_FootIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_HeelRaiser/leftLeg2_IKHeelControl/leftLeg2_FootIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_poleVectCounterAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_poleVectCounterAim/leftLeg2_FootArrowPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_ToeRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_ToeRaiser/leftLeg2_ToeIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/leftLeg2_ParentToWorldNull/leftLeg2_LegIKBuffer/leftLeg2_LegIKControl/leftLeg2_LegIKAimed/leftLeg2_ToeRaiser/leftLeg2_ToeIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightArm1_ParentToWorldNull
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightArm1_ParentToWorldNull/rightArm1_ArmIKBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightArm1_ParentToWorldNull/rightArm1_ArmIKBuffer/rightArm1_ArmIKControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightArm1_ParentToWorldNull/rightArm1_ArmIKBuffer/rightArm1_ArmIKControl/rightArm1_ArmIKHandle
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightArm1_ParentToWorldNull/rightArm1_ArmIKBuffer/rightArm1_ArmIKControl/rightArm1_locator2
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightArm1_ParentToWorldNull/rightArm1_distanceDimension5
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_arrowClusters
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_arrowClusters/rightLeg1_footControlSizer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_HeelRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_HeelRaiser/rightLeg1_IKHeelControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_HeelRaiser/rightLeg1_IKHeelControl/rightLeg1_DistanceMeasure2
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_HeelRaiser/rightLeg1_IKHeelControl/rightLeg1_FootIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_HeelRaiser/rightLeg1_IKHeelControl/rightLeg1_FootIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_poleVectCounterAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_poleVectCounterAim/rightLeg1_FootArrowPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_ToeRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_ToeRaiser/rightLeg1_ToeIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg1_ParentToWorldNull/rightLeg1_LegIKBuffer/rightLeg1_LegIKControl/rightLeg1_LegIKAimed/rightLeg1_ToeRaiser/rightLeg1_ToeIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_arrowClusters
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_arrowClusters/rightLeg2_footControlSizer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_HeelRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_HeelRaiser/rightLeg2_IKHeelControl
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_HeelRaiser/rightLeg2_IKHeelControl/rightLeg2_DistanceMeasure2
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_HeelRaiser/rightLeg2_IKHeelControl/rightLeg2_FootIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_HeelRaiser/rightLeg2_IKHeelControl/rightLeg2_FootIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_poleVectCounterAim
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_poleVectCounterAim/rightLeg2_FootArrowPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_ToeRaiser
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_ToeRaiser/rightLeg2_ToeIK
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/rightLeg2_ParentToWorldNull/rightLeg2_LegIKBuffer/rightLeg2_LegIKControl/rightLeg2_LegIKAimed/rightLeg2_ToeRaiser/rightLeg2_ToeIKPoleVector
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/TSMG_upper_body_buffer
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/TSMG_upper_body_buffer/TSMG_upper_body
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/TSMG_upper_body_buffer/TSMG_upper_body/head1_ParentToUpperBody
+        weight: 1
+      - path: TSMG_Rig/TSMG_root/TSMG_IK_Controllers/TSMG_upper_body_buffer/TSMG_upper_body/head1_ParentToUpperBody/head1_rotIsolate
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+      additiveType: 0
+      basePoseType: 0
+      additiveSelectedAnimation: {instanceID: 0}
+      additiveSelectedAnimationFrameIndex: 0
+    isReadable: 1
+    tuanjieGIEnable: 0
+    tuanjieGIGenSDFFactor: 1
+    tuanjieGIGenSDFBias: 0.25
+    tuanjieGIDoubleSidedMode: 0
+    tuanjieGIGenFacetNums: 12
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 30
+    meshCompression: 0
+    totalVerticesCount: 2412
+    totalTrianglesCount: 3662
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  virtualGeometry:
+    virtualGeometry: 0
+    useTransparent: 0
+    setVGForeachMesh: 0
+    isFirstUse: 1
+    virtualGeometrySettings:
+      generateGeometryBuffer: 0
+      surfaceCompensation: 0
+      allMeshUse: 1
+      ignoreSimpleMesh: 0
+      transformScaleState: 0
+      isPossibleOverflow: 0
+      hasBoneData: 0
+      isBoneCountOverflow: 0
+    virtualGeometryPlatformSettings:
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: DefaultVirtualGeometryPlatform
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      boneWeightPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: Standalone
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      boneWeightPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: iPhone
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      boneWeightPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    - serializedVersion: 0
+      overridden: 0
+      ignorePlatformSupport: 0
+      buildTarget: Android
+      positionPrecision: -2147483648
+      normalPrecision: -2147483648
+      tangentPrecision: -2147483648
+      boneWeightPrecision: -2147483648
+      detailedTriangleCount: 0
+      detailedVertexCount: 0
+      rootPageSize: 0
+      streamablePageSize: 0
+      reserveTrianglePercent: 100
+      reserveDetailLevel: 0
+    selectedVGMeshes:
+    - index: 0
+      meshName: polySurface24
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    supportVGMeshes:
+    - index: 0
+      meshName: polySurface24
+      lodLevel: 0
+      meshGeometryBuffer: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  overrideDefaultPose: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    namedPoseList:
+    - name: Default
+      skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 30
+    rootMotionBoneName: 
+    defaultPoseIndex: -1
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

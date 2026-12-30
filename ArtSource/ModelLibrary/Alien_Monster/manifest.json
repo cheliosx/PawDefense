@@ -1,0 +1,52 @@
+{
+  "model_id": "6ae5145af74fc39211244734",
+  "name": "Alien_Monster",
+  "credits_charged": 50,
+  "archive_bytes": 4160019,
+  "encrypted_bytes": 4160032,
+  "sha256": "311e11de59a15689f709a216813ed34a8fe1d26da88bd4d186f93ef01598265a",
+  "verified": true,
+  "zip_crc_verified": true,
+  "extracted_files_verified": true,
+  "extracted_bytes": 10631553,
+  "file_counts": {
+    ".prefab": 1,
+    ".meta": 8,
+    ".controller": 1,
+    ".mat": 1,
+    ".fbx": 4,
+    ".png": 1
+  },
+  "prefab_path": "extracted/Assets/A3DLib/9839fb848b851ac9/Alien_Monster/Alien Monster.prefab",
+  "paired_meta_files": 8,
+  "text_guid_references": {
+    "Models/Idle.fbx.meta": [
+      "Materials/alien.mat"
+    ],
+    "Models/Jump.fbx.meta": [
+      "Materials/alien.mat"
+    ],
+    "Models/Look Around.fbx.meta": [
+      "Materials/alien.mat"
+    ],
+    "Models/Take ahit.fbx.meta": [
+      "Materials/alien.mat"
+    ]
+  },
+  "builtin_guids": [],
+  "unresolved_text_guids": {},
+  "unscanned_binary_serializations": [],
+  "binary_dependency_check": {
+    "method": "UnityPy SerializedFile.externals; raw bytes, GUID byte order and Unity nibble ordering compared with packaged .meta files",
+    "status": "unresolved",
+    "builtin_paths": ["Resources/tuanjie_builtin_extra"],
+    "unmatched_external_ids_raw_hex": {
+      "Alien Monster.prefab": ["c85e6271ea84aa4982920de37416d663", "20e43018ea33ee4295b8c24b04c5f0f3", "1fe26c38b5a97544a5e1dbfddbcdf83b"],
+      "Animations/enemy2.controller": ["5fac65cf1531204c9f56793cca2b93c1", "c85e6271ea84aa4982920de37416d663", "d6542b2a4ec7304896002e50f6358c88", "ce260d0fb8363849b585ac08b654682a"],
+      "Materials/alien.mat": ["cdffa55676f6c341b6ce419e63785879"]
+    },
+    "unique_unmatched_count": 7,
+    "note": "ZIP 完整性已验证。二进制文件中的非内置引用未匹配到包内 .meta；未修改资源，未在编辑器验证。"
+  },
+  "imported_into_unity": false
+}

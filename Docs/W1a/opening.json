@@ -1,0 +1,89 @@
+{
+    "schemaVersion": 2,
+    "contentVersion": "0.3.0",
+    "savedAtUtc": "2026-12-26T04:34:07.2840192Z",
+    "revision": 19,
+    "profile": {
+        "stageRecords": [
+            {
+                "stageId": "meadow",
+                "cleared": false,
+                "bestClearedWave": 0
+            },
+            {
+                "stageId": "pine",
+                "cleared": false,
+                "bestClearedWave": 0
+            },
+            {
+                "stageId": "cedar",
+                "cleared": false,
+                "bestClearedWave": 0
+            }
+        ],
+        "story": 26,
+        "heroIds": [
+            "aju"
+        ],
+        "seenPetIds": [],
+        "settings": {
+            "soundEnabled": true,
+            "quality": "low"
+        }
+    },
+    "hasRun": true,
+    "run": {
+        "runId": "250843407f2b439fa95449147ac67a64",
+        "stageId": "gate",
+        "phase": "BeforeWave",
+        "mode": 1,
+        "nextWave": 1,
+        "wallHp": 1000,
+        "gold": 0,
+        "upgradeLevel": 0,
+        "speed": 1,
+        "summonCount": 3,
+        "mergeCount": 0,
+        "timeMs": 0,
+        "kills": 0,
+        "breakMs": 0,
+        "slots": [
+            {
+                "petId": "",
+                "star": 0
+            },
+            {
+                "petId": "",
+                "star": 0
+            },
+            {
+                "petId": "dog",
+                "star": 1
+            },
+            {
+                "petId": "cat",
+                "star": 1
+            },
+            {
+                "petId": "fox",
+                "star": 1
+            },
+            {
+                "petId": "",
+                "star": 0
+            },
+            {
+                "petId": "",
+                "star": 0
+            }
+        ],
+        "pickedSkillIds": [],
+        "pendingSkillIds": [],
+        "random": {
+            "algorithm": "PM16807-v1",
+            "summonState": 893185807,
+            "choiceState": 1449067504,
+            "spawnState": 1
+        }
+    }
+}

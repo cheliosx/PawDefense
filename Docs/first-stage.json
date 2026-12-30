@@ -1,0 +1,48 @@
+{
+  "contentVersion": "0.1.0",
+  "rules": {
+    "slotCount": 7, "maxStar": 3, "startGold": 300, "summonCost": 100,
+    "firstPetId": "cat", "starDamagePermille": [1000, 2200, 4900],
+    "sellGold": [40, 80, 160], "upgradeCosts": [200, 300, 400], "upgradeDamagePermille": 150
+  },
+  "pets": [
+    {"id":"cat", "name":"猎猫", "assetKey":"pets/cat", "attack":"arrow", "damage":20, "intervalMs":600, "rangeCm":1100, "radiusCm":0, "slowPermille":0, "slowMs":0},
+    {"id":"fox", "name":"赤狐", "assetKey":"pets/fox", "attack":"splash", "damage":24, "intervalMs":1300, "rangeCm":1000, "radiusCm":180, "slowPermille":0, "slowMs":0},
+    {"id":"rabbit", "name":"雪兔", "assetKey":"pets/rabbit", "attack":"frost", "damage":12, "intervalMs":900, "rangeCm":1000, "radiusCm":0, "slowPermille":300, "slowMs":1500}
+  ],
+  "enemies": [
+    {"id":"puff", "name":"绒球兵", "hp":60, "speedCmSec":65, "wallDamage":15, "intervalMs":1200, "gold":4},
+    {"id":"swift", "name":"快脚球", "hp":45, "speedCmSec":125, "wallDamage":10, "intervalMs":900, "gold":4},
+    {"id":"shell", "name":"硬壳球", "hp":210, "speedCmSec":50, "wallDamage":32, "intervalMs":1500, "gold":8},
+    {"id":"guard", "name":"精英卫士", "hp":950, "speedCmSec":60, "wallDamage":60, "intervalMs":1400, "gold":40},
+    {"id":"chief", "name":"橡果巨兽", "hp":4800, "speedCmSec":45, "wallDamage":105, "intervalMs":1500, "gold":100}
+  ],
+  "skills": [
+    {"id":"cat_volley", "name":"猫爪连射", "requiresPet":"cat", "effect":"extraShotEveryN", "value":3, "maxStacks":1},
+    {"id":"fox_blast", "name":"火球扩散", "requiresPet":"fox", "effect":"radiusAddCm", "value":60, "maxStacks":1},
+    {"id":"long_frost", "name":"寒气延长", "requiresPet":"rabbit", "effect":"slowAddMs", "value":500, "maxStacks":1},
+    {"id":"ice_mark", "name":"冰霜印记", "requiresPet":"rabbit", "effect":"damageVsSlowPermille", "value":250, "maxStacks":1},
+    {"id":"merge_bonus", "name":"合成红包", "requiresPet":"", "effect":"goldPerMerge", "value":30, "maxStacks":1},
+    {"id":"team_power", "name":"全队增伤", "requiresPet":"", "effect":"damageAddPermille", "value":100, "maxStacks":3},
+    {"id":"haste", "name":"加速", "requiresPet":"", "effect":"attackSpeedAddPermille", "value":100, "maxStacks":3},
+    {"id":"repair", "name":"修墙", "requiresPet":"", "effect":"healWall", "value":250, "maxStacks":4},
+    {"id":"cash", "name":"金币补给", "requiresPet":"", "effect":"grantGold", "value":120, "maxStacks":4}
+  ],
+  "stages": [{
+    "id":"meadow", "name":"橡果草甸", "prerequisiteId":"", "mapKey":"maps/meadow",
+    "wallMaxHp":1000, "widthCm":840, "lengthCm":1600, "petPool":["cat","fox","rabbit"],
+    "choiceAfter":[2,4,6,8], "waveGold":40,
+    "waves":[
+      {"number":1, "groups":[{"enemyId":"puff","count":10,"startMs":0,"intervalMs":2300}]},
+      {"number":2, "groups":[{"enemyId":"puff","count":12,"startMs":0,"intervalMs":1900},{"enemyId":"swift","count":4,"startMs":6000,"intervalMs":3500}]},
+      {"number":3, "groups":[{"enemyId":"puff","count":14,"startMs":0,"intervalMs":1700},{"enemyId":"shell","count":3,"startMs":4000,"intervalMs":6000}]},
+      {"number":4, "groups":[{"enemyId":"swift","count":16,"startMs":0,"intervalMs":1500},{"enemyId":"shell","count":5,"startMs":0,"intervalMs":4500}]},
+      {"number":5, "groups":[{"enemyId":"guard","count":1,"startMs":8000,"intervalMs":0},{"enemyId":"puff","count":20,"startMs":0,"intervalMs":1200}]},
+      {"number":6, "groups":[{"enemyId":"shell","count":9,"startMs":0,"intervalMs":3000},{"enemyId":"swift","count":20,"startMs":3500,"intervalMs":1100}]},
+      {"number":7, "groups":[{"enemyId":"puff","count":28,"startMs":0,"intervalMs":900},{"enemyId":"shell","count":12,"startMs":1000,"intervalMs":2200}]},
+      {"number":8, "groups":[{"enemyId":"swift","count":35,"startMs":0,"intervalMs":700},{"enemyId":"guard","count":2,"startMs":4000,"intervalMs":12000}]},
+      {"number":9, "groups":[{"enemyId":"shell","count":16,"startMs":0,"intervalMs":1600},{"enemyId":"swift","count":22,"startMs":1500,"intervalMs":1100}]},
+      {"number":10, "groups":[{"enemyId":"chief","count":1,"startMs":6000,"intervalMs":0},{"enemyId":"puff","count":24,"startMs":0,"intervalMs":1100}]}
+    ]
+  }]
+}

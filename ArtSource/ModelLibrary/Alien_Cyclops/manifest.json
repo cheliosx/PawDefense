@@ -1,0 +1,64 @@
+{
+  "model_id": "6afd2f10d9477a99fe2e0720",
+  "name": "Alien_Cyclops",
+  "credits_charged": 70,
+  "archive_bytes": 954033,
+  "encrypted_bytes": 954048,
+  "sha256": "d66155e64a5b9b5bf1330355e028bb2d0aaad4b1b1c1c180d3fe3edebfdd54d0",
+  "verified": true,
+  "zip_crc_verified": true,
+  "extracted_files_verified": true,
+  "extracted_bytes": 7031771,
+  "file_counts": {
+    ".prefab": 1,
+    ".meta": 24,
+    ".controller": 1,
+    ".mat": 2,
+    ".fbx": 18,
+    ".psd": 2
+  },
+  "prefab_path": "extracted/Assets/A3DLib/4821605f0499a5ce/Alien_Cyclops/Alien Cyclops.prefab",
+  "paired_meta_files": 24,
+  "text_guid_references": {
+    "Alien Cyclops.prefab": [
+      "Animations/Alien Cyclops.controller",
+      "Materials/Alien Cyclops.mat",
+      "Models/Alien Cyclops.FBX"
+    ],
+    "Animations/Alien Cyclops.controller": [
+      "Models/Alien Cyclops@Cast Spell.FBX",
+      "Models/Alien Cyclops@Die.FBX",
+      "Models/Alien Cyclops@Head Attack.FBX",
+      "Models/Alien Cyclops@Idle 01.FBX",
+      "Models/Alien Cyclops@Idle 02.FBX",
+      "Models/Alien Cyclops@Jump In Place.FBX",
+      "Models/Alien Cyclops@Jump W Root.FBX",
+      "Models/Alien Cyclops@Projectile Attack.FBX",
+      "Models/Alien Cyclops@Run Forward In Place.FBX",
+      "Models/Alien Cyclops@Run Forward W Root.FBX",
+      "Models/Alien Cyclops@Spawn.FBX",
+      "Models/Alien Cyclops@Take Damage.FBX",
+      "Models/Alien Cyclops@Turn Left.FBX",
+      "Models/Alien Cyclops@Turn Right.FBX",
+      "Models/Alien Cyclops@Underground.FBX",
+      "Models/Alien Cyclops@Walk Forward In Place.FBX",
+      "Models/Alien Cyclops@Walk Forward W Root.FBX"
+    ],
+    "Materials/02 - Default_Alien Cyclops.mat": [
+      "Textures/Alien Cyclops.psd"
+    ],
+    "Materials/Alien Cyclops.mat": [
+      "Textures/Alien Cyclops Emission.psd",
+      "Textures/Alien Cyclops.psd"
+    ],
+    "Models/Alien Cyclops.FBX.meta": [
+      "Materials/02 - Default_Alien Cyclops.mat"
+    ]
+  },
+  "builtin_guids": [
+    "0000000000000000f000000000000000"
+  ],
+  "unresolved_text_guids": {},
+  "unscanned_binary_serializations": [],
+  "imported_into_unity": false
+}

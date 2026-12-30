@@ -1,0 +1,14 @@
+# Tuanjie / Unity generated
+PawDefense/Library/
+PawDefense/Temp/
+PawDefense/Logs/
+PawDefense/obj/
+PawDefense/UserSettings/
+PawDefense/screenshots/
+PawDefense/*.csproj
+PawDefense/*.sln
+
+# Local AI tool data (not project source)
+.workbuddy/
+.codely-cli/
+*.miora
