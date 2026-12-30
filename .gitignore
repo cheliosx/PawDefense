@@ -12,3 +12,6 @@ PawDefense/*.sln
 .workbuddy/
 .codely-cli/
 *.miora
+
+# WorkBuddy 图片生成工具的过程文件
+*.miora
