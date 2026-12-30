@@ -28,6 +28,7 @@ namespace PawDefense
         const float Sea = -.6f, Step = .375f;
         const int W = 100, D = 176;
         readonly Material paint;
+        Material ripple;
         readonly List<Mesh> meshes = new List<Mesh>();
         readonly System.Random dice = new System.Random(314159);
         float Rand(float a, float b) => a + (float)dice.NextDouble() * (b-a);
@@ -49,6 +50,7 @@ namespace PawDefense
                 PlanRoads();
                 Sculpt();
                 Ocean();
+                Ripples();
                 for (int i=0; i<6; ++i)
                 {
                     Province(i);
@@ -73,6 +75,7 @@ namespace PawDefense
             if (Root) UnityEngine.Object.Destroy(Root);
             foreach (Mesh m in meshes) if (m) UnityEngine.Object.Destroy(m);
             meshes.Clear();
+            if (ripple) UnityEngine.Object.Destroy(ripple);
         }
 
         // Flat-shaded mesh builder. ForestToon's vertex alpha is a rig tag, always 255 here.
@@ -174,20 +177,71 @@ namespace PawDefense
         // each town and its plaza level even where the river would erode its bank.
         static float Rise(float z) => .026f*(z+24) + .12f*Sin(.25f*z);
         static float Noise(float x,float z) => PerlinNoise(x+73.3f,z+81.6f)-.5f;
+        // Six organic islands and a trail of islets replace the old rectangular shelf.
+        // Every blob is a soft ellipse; smooth-max unions round the joins and the
+        // domain warp below bends coastlines so no landmass reads as a circle.
+        static float Egg(float x, float z, float cx, float cz, float rx, float rz, float rot)
+        {
+            float dx=x-cx, dz=z-cz, c=Cos(rot), s=Sin(rot);
+            float u=(dx*c+dz*s)/rx, v=(dz*c-dx*s)/rz;
+            return 1f-Sqrt(u*u+v*v);
+        }
+        static float Blend(float a, float b)
+        {
+            const float k=.15f;
+            float h=Clamp01(.5f+.5f*(a-b)/k);
+            return Lerp(b,a,h)+k*h*(1-h);
+        }
+        static float Archipelago(float x, float z)
+        {
+            float e=-9f;
+            // 01 喵村小岛与通往橡果乡的沙洲半岛
+            e=Blend(e,Egg(x,z, 0f,-.6f, 2.9f,3.7f,.05f));
+            e=Blend(e,Egg(x,z, -1.4f,-4.6f, 1.9f,2.3f,-.2f));
+            e=Blend(e,Egg(x,z, -3.2f,-8.4f, 1.9f,2.4f,-.3f));
+            e=Blend(e,Egg(x,z, -5.2f,-12f, 2.3f,2.6f,-.35f));
+            e=Blend(e,Egg(x,z, -6.6f,-15.4f, 2.5f,2.5f,-.2f));
+            // 橡果乡 02–05
+            e=Blend(e,Egg(x,z, -7.9f,-21.4f, 5.8f,6.4f,.22f));
+            e=Blend(e,Egg(x,z, -10.9f,-17.4f, 3f,2.6f,-.35f));
+            e=Blend(e,Egg(x,z, -2.6f,-20.6f, 2.9f,3.1f,.4f));
+            // 星汊水乡 06–10
+            e=Blend(e,Egg(x,z, 7.4f,-19.2f, 5.9f,8.3f,-.14f));
+            e=Blend(e,Egg(x,z, 4.4f,-11.1f, 2.9f,3.1f,.1f));
+            e=Blend(e,Egg(x,z, 10.9f,-12.6f, 2.3f,2.4f,-.3f));
+            // 青竹岭 11–15
+            e=Blend(e,Egg(x,z, -7.5f,-2.4f, 5.6f,7.2f,.14f));
+            e=Blend(e,Egg(x,z, -6.3f,-8.2f, 2.6f,2.4f,.1f));
+            e=Blend(e,Egg(x,z, -10.2f,5.9f, 3f,3f,-.2f));
+            // 赤砂峡 16–20
+            e=Blend(e,Egg(x,z, 8.2f,-1.2f, 5.2f,6.6f,-.18f));
+            e=Blend(e,Egg(x,z, 7.9f,-6.6f, 2.2f,2.2f,.1f));
+            e=Blend(e,Egg(x,z, 4.2f,-1.8f, 2.3f,2.2f,.2f));
+            e=Blend(e,Egg(x,z, 4.7f,6.4f, 3.3f,2.9f,.25f));
+            // 霜冠山 21–25
+            e=Blend(e,Egg(x,z, -7.8f,18.4f, 5.6f,7.9f,-.1f));
+            e=Blend(e,Egg(x,z, -6.7f,11.2f, 2.5f,2.4f,.1f));
+            e=Blend(e,Egg(x,z, -3.4f,24.5f, 3.1f,3.2f,.2f));
+            // 烬灯群峰 26–30 与火山口
+            e=Blend(e,Egg(x,z, 7f,19.2f, 6.1f,7.9f,.15f));
+            e=Blend(e,Egg(x,z, 4f,12.9f, 2.5f,2.6f,-.1f));
+            e=Blend(e,Egg(x,z, 8.7f,26.4f, 3.9f,3.6f,.05f));
+            // 散布的无人礁岛
+            e=Blend(e,Egg(x,z, -16f,-13.2f, 1.6f,1.1f,.4f));
+            e=Blend(e,Egg(x,z, 16.2f,-8.8f, 1.35f,1.6f,-.3f));
+            e=Blend(e,Egg(x,z, 15.9f,8.2f, 1.25f,1f,.1f));
+            e=Blend(e,Egg(x,z, -16.3f,12.4f, 1.35f,1.15f,-.2f));
+            e=Blend(e,Egg(x,z, -.8f,-26.6f, 1.15f,.95f,.3f));
+            e=Blend(e,Egg(x,z, 15.2f,27.2f, 1.2f,1f,.5f));
+            e=Blend(e,Egg(x,z, -14.9f,-27f, .9f,.8f,.2f));
+            return e;
+        }
         static float Shore(float x, float z)
         {
-            float dx=Max(Abs(x)-9,0), dz=Max(Abs(z)-23,0);
-            float d=6.5f-Sqrt(dx*dx+dz*dz) + 3.6f*Noise(x*.25f,z*.25f) + Noise(x,z);
-            float main=Abs(x-.76f*Sin(z*.48f)-.36f*Sin(z*1.12f))-.84f-.27f*Cos(z*.7f);
-            d=Min(d,Max(main,z-12.7f));
-            float estuary=Abs(z+17.4f-1.6f*Sin(x*.64f))-.76f;
-            d=Min(d,Max(estuary,-x));
-            float gorge=Abs(x-7.4f-.72f*Sin(z*1.2f))-.55f;
-            d=Min(d,Max(gorge,Abs(z+2)-4.55f));
-            float lake=(P(x+8.3f,z-5.5f)*.68f).magnitude-1.36f;
-            d=Min(d,lake);
-            float bay=P((x-8.1f)*.68f,z+21.1f).magnitude-2.15f;
-            return Min(d,bay) + .4f*Noise(x*.8f,z*.8f);
+            float wx=x+1.05f*Noise(x*.19f+4.1f,z*.19f);
+            float wz=z+1.05f*Noise(x*.19f,z*.19f+7.3f);
+            float e=Archipelago(wx,wz);
+            return e*4.75f + .5f*Noise(x*.42f,z*.42f) + .22f*Noise(x*.9f,z*.9f);
         }
         static int GroundColor(float x, float z)
         {
@@ -268,6 +322,52 @@ namespace PawDefense
                 if (i%4==0) Tri(p-m*.45f-l*3,p-l*2,p+m*.68f-l*3,tint);
             }
             Flush("Tidal shelf • 144 × 164",false,false);
+        }
+        // A transparent animation sheet floating just above the water plane. The shader
+        // turns the shore distance and world position into lapping foam, channel streaks
+        // and slow sea sparkles, so rivers and coastlines feel alive without new geometry.
+        void Ripples()
+        {
+            var shader = Shader.Find("PawDefense/WaterRipple");
+            if (!shader) return;
+            ripple = new Material(shader);
+            var verts = new List<Vector3>();
+            var uvs = new List<Vector2>();
+            var shores = new List<Vector2>();
+            var tris = new List<int>();
+            void Point(int x, int z)
+            {
+                Sample s = grid[x,z];
+                verts.Add(V(s.p.x, Sea + .012f, s.p.z));
+                uvs.Add(new Vector2(s.p.x, s.p.z));
+                shores.Add(new Vector2(s.shore, 0));
+            }
+            for (int i=0; i<W; ++i)
+            for (int j=0; j<D; ++j)
+            {
+                Sample a=grid[i,j],b=grid[i,j+1],c=grid[i+1,j+1],d=grid[i+1,j];
+                if (a.p.y>Sea && b.p.y>Sea && c.p.y>Sea && d.p.y>Sea) continue;
+                int k=verts.Count;
+                Point(i,j); Point(i,j+1); Point(i+1,j+1); Point(i+1,j);
+                tris.Add(k); tris.Add(k+1); tris.Add(k+2);
+                tris.Add(k); tris.Add(k+2); tris.Add(k+3);
+            }
+            if (verts.Count == 0) return;
+            var mesh = new Mesh { name = "Water ripples" };
+            meshes.Add(mesh);
+            if (verts.Count > 65534) mesh.indexFormat = IndexFormat.UInt32;
+            mesh.SetVertices(verts);
+            mesh.SetUVs(0, uvs);
+            mesh.SetUVs(1, shores);
+            mesh.SetTriangles(tris, 0);
+            mesh.UploadMeshData(true);
+            var go = new GameObject("Water ripples", typeof(MeshFilter), typeof(MeshRenderer));
+            go.transform.SetParent(Root.transform, false);
+            go.GetComponent<MeshFilter>().sharedMesh = mesh;
+            var renderer = go.GetComponent<MeshRenderer>();
+            renderer.sharedMaterial = ripple;
+            renderer.shadowCastingMode = ShadowCastingMode.Off;
+            renderer.receiveShadows = false;
         }
         // Exact interpolation of the two triangles sharing diagonal AC.
         Vector3 Ground(float x, float z)

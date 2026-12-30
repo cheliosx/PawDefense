@@ -10,6 +10,8 @@ namespace PawDefense
         Text treasury, territory, objective, townTitle, region, owner, resources, dispatch, context, action, wallet;
         readonly Text[] tags = new Text[31], hire = new Text[2];
         readonly Image[] pins = new Image[31];
+        RawImage postcard;
+        GameObject postcardPlate;
         WorldLandscape landscape;
         WorldMapInput gestures;
         Vector2 pan;
@@ -60,6 +62,14 @@ namespace PawDefense
             }
             SmallButton(townPanel, "Leave", .5f, -151, -176, 280, 98, "离开城镇", game.LeaveTown, Teal, 31);
             action = SmallButton(townPanel, "Action", .5f, 151, -176, 280, 98, "", TownAction, OpenRoad, 30);
+            // Town prototype illustration: shown in place of the small 3D diorama when
+            // a town is opened, sitting between the name plaque and the details panel.
+            var card = Plate(town, "Postcard", 1, 0, -463, 664, 462, Teal);
+            var art = Rect(card, "Art", .5f, 0, 2, 632, 426).gameObject.AddComponent<RawImage>();
+            art.raycastTarget = false;
+            postcard = art;
+            postcardPlate = card.gameObject;
+            postcardPlate.SetActive(false);
             town.gameObject.SetActive(false);
         }
 
@@ -86,10 +96,30 @@ namespace PawDefense
             FrameWorld();
         }
 
+        // Entering the map frames the town that matters right now instead of the whole
+        // atlas; the 全图 button still returns to the full overview.
+        const float OpeningZoom = 2.1f;
+        int OpeningFocus()
+        {
+            var w = game.World;
+            if (game.Book.Run != null) return game.RunCity;
+            if (w.alert > 0) return w.alert;
+            if (game.Book.Progress.story != StoryBeat.Atlas) return 1;
+            int best = 1;
+            for (int i = 2; i <= 30; i++) if (w.Owns(i) && i > best) best = i;
+            return best;
+        }
+
         public void ShowWorld(bool reset)
         {
-            if (reset) { pan = Vector2.zero; zoom = 1; }
+            if (reset) { pan = Vector2.zero; zoom = OpeningZoom; }
             OpenWorldView(false);
+            if (reset)
+            {
+                Vector3 focus = landscape.Point(OpeningFocus()) - Center;
+                pan = new Vector2(focus.x, focus.z);
+                FrameWorld();
+            }
             territory.text = $"存档 {game.Slot:00}   ·   喵星球   {game.World.Count} / 30 城";
             TickClock();
         }
@@ -268,6 +298,12 @@ namespace PawDefense
             bool active = game.Book.Run != null;
             region.text = $"{city.region}  ·  {city.landmark}";
             townTitle.text = $"{id:00}   {city.name}";
+            var concept = Resources.Load<Texture2D>("Towns/town-" + id.ToString("00"));
+            if (postcardPlate != null)
+            {
+                postcardPlate.SetActive(concept != null);
+                postcard.texture = concept;
+            }
             owner.color = Hex(Gold);
             owner.text = owned ? "我方领地" : w.Ever(id) ? "已失守  ·  怪物占领" : "怪物占领";
             wallet.text = prologue ? "喵村序章  ·  完成后开放远征和招募" : Wallet() + $"    伙伴 {game.Book.Progress.heroIds.Length + w.recruits.Length}";
